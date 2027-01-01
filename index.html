@@ -18,7 +18,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400&family=Pinyon+Script&family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Pinyon+Script&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light;--linen:#e9dfd6;--light:#fffaf4;--shade:#b9a797;--ink:#1b1613;--line:#6f6a64;
 /* One accent: the dusty pink from the wedding flowers, in three depths */
@@ -27,15 +27,18 @@
 /* Apple's springs. smooth and snappy are fitted beziers, which iPhones run at full frame rate; pop keeps the real overshoot for small feedback */
 --smooth:cubic-bezier(.226,.172,.148,1);--snappy:cubic-bezier(.222,.059,.307,.995);
 --pop:linear(0,.146,.423,.685,.874,.984,1.034,1.046,1.039,1.027,1.014,1.006,1.001,.998,.998,.998,.999,.999,1,1,1);
---stage:radial-gradient(ellipse at 50% 38%,#a58a6c,#6f5640 52%,#38291c);--script:"Pinyon Script","Snell Roundhand",cursive;--serif:"PT Serif",Georgia,serif;
-/* Script is for names and flourishes. Anything a guest must read at a glance uses --title. */
---title:"Cormorant Garamond","Cochin","PT Serif",Georgia,serif}
+--stage:radial-gradient(ellipse at 50% 38%,#a58a6c,#6f5640 52%,#38291c);--script:"Pinyon Script","Snell Roundhand",cursive;--serif:"Playfair Display","Didot","Bodoni 72",Georgia,serif}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--linen) url(assets/linen.jpg) 0 0/130px;color:var(--ink);font:400 18px/1.6 var(--serif);overflow-x:clip}
 body.sealed{overflow:hidden}
 h2,p,dl,dd,fieldset{margin:0;padding:0;border:0}
-h2{font:400 clamp(50px,9vw,88px)/1.05 var(--script)}
+*{font-variant-numeric:lining-nums!important}
+/* Every heading: a script word, then Playfair capitals */
+h2{font:400 clamp(33px,6vw,54px)/1.1 var(--serif);letter-spacing:.14em;text-indent:.14em;text-transform:uppercase}
+h2 span,.face .t span{display:block;margin-bottom:-.1em;font:400 1.62em/1 var(--script);letter-spacing:0;text-indent:0;text-transform:none;white-space:nowrap}
+#venue h2 span{font-size:min(1.45em,12vw);margin-bottom:0}
+footer h2{font:400 clamp(50px,9vw,88px)/1.05 var(--script);letter-spacing:0;text-indent:0;text-transform:none}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--ink);outline-offset:4px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
@@ -105,10 +108,10 @@ a{color:inherit}
 #count div{display:flex;flex-direction:column-reverse;justify-content:center;width:clamp(72px,19vw,168px);aspect-ratio:.74;border-radius:99px 99px 20px 20px;background:url(assets/linen.jpg) 0 0/130px;box-shadow:var(--raise);position:relative;padding:12px 0 10px}
 /* Pearls are drawn, because iPhones turn a dotted border into squares */
 #count div::after{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 74 100%22%3E%3Cpath d=%22M5.5 37A31.5 31.5 0 0 1 68.5 37V91A3.5 3.5 0 0 1 65 94.5H9A3.5 3.5 0 0 1 5.5 91Z%22 fill=%22none%22 stroke=%22%23b3a293%22 stroke-width=%222.3%22 stroke-linecap=%22round%22 stroke-dasharray=%220 4.2805%22 transform=%22translate%28.35 .45%29%22/%3E%3Cpath d=%22M5.5 37A31.5 31.5 0 0 1 68.5 37V91A3.5 3.5 0 0 1 65 94.5H9A3.5 3.5 0 0 1 5.5 91Z%22 fill=%22none%22 stroke=%22%23fffaf4%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-dasharray=%220 4.2805%22/%3E%3C/svg%3E") 0 0/100% 100%}
-#count dd{font:500 clamp(32px,6.8vw,66px)/1 var(--title);font-variant-numeric:tabular-nums lining-nums}
+#count dd{font:400 clamp(27px,5.8vw,56px)/1.15 var(--serif);font-variant-numeric:tabular-nums lining-nums!important}
 #count dt{font-size:clamp(13px,1.8vw,17px)}
 .date{font-size:clamp(21px,3vw,28px)}
-.date strong{display:flex;align-items:center;justify-content:center;gap:clamp(16px,3vw,30px);margin-top:10px;font:500 clamp(54px,10vw,92px)/1.1 var(--title);font-variant-numeric:lining-nums;white-space:nowrap}
+.date strong{display:flex;align-items:center;justify-content:center;gap:clamp(16px,3vw,30px);margin-top:10px;font:italic 400 clamp(42px,8vw,72px)/1.2 var(--serif);white-space:nowrap}
 .date strong::before,.date strong::after{content:"";width:clamp(34px,9vw,110px);height:2px;border-radius:2px;background:var(--pink-deep)}
 
 #cal{margin-top:34px}
@@ -143,24 +146,32 @@ a{color:inherit}
 #story [open] .tap::before{content:"Tap to close"}
 #story summary{--s:min(490px,100vw - 12px);width:var(--s);margin:0 0 0 calc(50% - var(--s)/2);aspect-ratio:880/820;background:url(assets/heart.png) 0 0/100% 100%}
 #story summary>*{position:absolute;inset-inline:0;text-align:center}
-#story summary h2{top:38%;font:500 min(57px,12.4vw)/1 var(--title)!important}
-#story .tap{top:55.5%;font-size:min(15px,4vw)}
-#story .tale{max-width:31em;margin:30px auto 0;font-size:19px;line-height:1.75;text-wrap:pretty}
+#story summary h2{top:27%;font-size:min(42px,9.2vw)}
+#story .tap{top:57%;font-size:min(15px,4vw)}
+#story .tale{max-width:28em;margin:30px auto 0;font:italic 400 20px/1.9 var(--serif);text-wrap:balance}
+#story .tale b{margin-right:.12em;font:400 2em/1 var(--script)}
 #map{width:min(540px,100vw - 28px);margin:64px 0 0 calc(50% - min(540px,100vw - 28px)/2)}
 #map svg{display:block;width:100%;height:auto;overflow:visible}
 #map text{fill:var(--ink);font-family:var(--serif);paint-order:stroke;stroke:#fbf6f0;stroke-width:7px;stroke-linejoin:round}
-#map .n{font-size:21px;font-weight:700}#map .s{font-size:19px;font-style:italic}
-#map .t{font:500 62px var(--title);stroke:none}
+#map .n{font-size:21px;font-weight:500}#map .s{font-size:19px;font-style:italic}
+#map .t{font-size:46px;letter-spacing:.1em;stroke:none}#map .p{font:400 76px var(--script);letter-spacing:0}
 #map .r{font-size:17px;font-style:italic;letter-spacing:.14em;stroke:none;fill:#7d4f4d}
 #map .draw{stroke-dasharray:1;transition:stroke-dashoffset 3.2s var(--smooth) .5s}
 #map.wait .draw{stroke-dashoffset:1}
 /* Wedding details: an embossed card whose two doors swing open */
 #folio{--s:min(400px,100vw - 44px);position:relative;width:var(--s);margin:0 0 0 calc(50% - var(--s)/2);perspective:1500px;container-type:inline-size;transition:translate .56s var(--smooth)}
 #folio .inside{position:relative;min-height:calc(var(--s)*1.68);padding:7cqw 4cqw 5cqw;display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:12px;background:url(assets/linen.jpg) 0 0/130px;box-shadow:0 14px 34px #8a786777,0 2px 5px #8a786755}
-#folio dl{flex:1;display:flex;flex-direction:column;justify-content:space-between;gap:14px}
-#folio dt{font:600 max(25px,7.2cqw)/1.15 var(--title);letter-spacing:.02em}
-#folio dt::after{content:"";display:block;width:44px;height:1px;margin:5px auto 6px;background:var(--pink-deep)}
-#folio dd{font-size:max(16px,4.7cqw);line-height:1.4}
+#folio h3{margin:0;font:400 9.6cqw/1 var(--serif);letter-spacing:.1em;text-transform:uppercase}
+#folio h3 span{margin-right:.08em;font:400 1.75em/1 var(--script);letter-spacing:0;text-transform:none}
+#folio dl{flex:1;display:grid;grid-template-columns:1fr 1fr;align-content:space-evenly;gap:4.4cqw 0;width:100%;margin-top:2cqw}
+#folio dl>div{padding:0 2cqw}
+#folio .wide{grid-column:1/-1}
+#folio .half+.half{border-left:1px solid var(--pink-deep)}
+/* a fine line with one pearl, between the groups */
+#folio .line{grid-column:1/-1;place-self:center;width:34cqw;height:7px;padding:0;background:radial-gradient(circle,var(--pink-deep) 0 3px,#0000 3.5px) 50%/7px 7px no-repeat,linear-gradient(90deg,var(--pink-deep) 44%,#0000 44% 56%,var(--pink-deep) 56%) 50%/100% 1px no-repeat}
+#folio dt{font:500 max(12.5px,3.5cqw)/1.4 var(--serif);letter-spacing:.2em;text-indent:.2em;text-transform:uppercase}
+#folio dd{margin-top:3px;font-size:max(15.5px,4.5cqw);line-height:1.5}
+#folio .name{display:block;margin:11px 0 4px;font:400 11cqw/1 var(--script)}
 #folio .shut{position:relative;padding:3px 14px;border:0;background:none;color:inherit;font:400 15px var(--serif);letter-spacing:.05em;cursor:pointer;text-decoration:underline;text-decoration-color:var(--pink-deep);text-underline-offset:5px}
 #folio .shut::after{content:"";position:absolute;inset:-9px -20px}
 #folio .doors{position:absolute;inset:0;padding:0;border:0;background:none;color:inherit;font:inherit;cursor:pointer;transform-style:preserve-3d;transition:visibility 0s}
@@ -170,7 +181,7 @@ a{color:inherit}
 #folio .door.r::after{background:linear-gradient(270deg,#fffaf400 98.6%,#fffaf4dd)}
 #folio .face{position:absolute;top:0;bottom:0;left:0;width:var(--s);background:url(assets/art.jpg) 0 0/100% 100%}
 #folio .door.r .face{left:auto;right:0}
-#folio .face .t{position:absolute;inset:27.5% 0 auto;font:500 14.5cqw/1 var(--title)}
+#folio .face .t{position:absolute;inset:27% 0 auto;font:400 11cqw/1.1 var(--serif);letter-spacing:.14em;text-indent:.14em;text-transform:uppercase}
 #folio .face .rule{position:absolute;left:calc(50% - 22px);top:72.5%;width:44px;height:1px;background:var(--pink-deep)}
 #folio .face .tap{position:absolute;inset:75% 0 auto}
 #folio img{position:absolute;left:36%;top:49.5%;width:28%;height:auto;filter:drop-shadow(0 6px 8px #6f4a4866);transition:transform .7s var(--smooth),opacity .4s linear}
@@ -186,8 +197,6 @@ a{color:inherit}
 #folio.open .inside>*{transition-delay:.55s}
 
 /* Program: a fine ribbon winds down the day, words on one side and a drawing on the other */
-#program h2{font:500 clamp(40px,7vw,60px)/1 var(--title);letter-spacing:.16em;text-transform:uppercase;padding-left:.16em}
-#program h2 span{display:block;margin-bottom:-.12em;font:400 1.5em/1 var(--script);letter-spacing:0;text-transform:none}
 #program .day{--s:min(560px,100vw - 96px);position:relative;width:var(--s);margin:40px 0 0 calc(50% - var(--s)/2)}
 #program ol{list-style:none;margin:0;padding:0}
 #program li{position:relative;display:grid;grid-template-columns:33% 1fr;column-gap:19%;align-items:center;height:128px;text-align:left}
@@ -197,15 +206,15 @@ a{color:inherit}
 #program .f{fill:var(--pink-light)}#program .w{fill:#f1e8df}
 #program li::before{content:"";position:absolute;left:calc(41% - 5px);top:calc(50% - 5px);width:10px;height:10px;border-radius:50%;background:var(--pink-deep);box-shadow:0 0 0 4px #efe6dd}
 #program li:nth-child(even)::before{left:calc(59% - 5px)}
-#program b{display:block;font:600 clamp(28px,7.4vw,36px)/1.05 var(--title);font-variant-numeric:lining-nums;white-space:nowrap}
+#program b{display:block;font:400 clamp(25px,6.6vw,33px)/1.1 var(--serif);white-space:nowrap}
 #program li span{display:block;margin-top:5px;font-size:clamp(16px,2.4vw,19px);line-height:1.35;text-wrap:balance}
 #flow{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:var(--pink-deep);transition:clip-path 3s var(--smooth)}
 #flow path{vector-effect:non-scaling-stroke;stroke-width:1.6}#flow path:first-child{stroke:var(--pink);stroke-width:1}
 #flow.wait{opacity:1;translate:none;clip-path:inset(0 0 100%)}
 
 /* Reply */
-#rsvp{display:flex;align-items:center;justify-content:center;gap:clamp(16px,3vw,30px);font:500 clamp(50px,8vw,78px)/1.1 var(--title)!important;letter-spacing:.16em}
-#rsvp span{margin-right:-.16em}
+#rsvp{text-indent:0;display:flex;align-items:center;justify-content:center;gap:clamp(16px,3vw,30px);letter-spacing:.16em}
+#rsvp span{margin:0 -.16em 0 0;font:inherit;letter-spacing:inherit}
 #rsvp::before,#rsvp::after{content:"";width:clamp(34px,9vw,110px);height:2px;background:var(--pink-deep)}
 #reply-band .by{margin-top:14px;font-size:clamp(19px,2.6vw,23px)}
 form{max-width:500px;margin:44px auto 0;display:grid;gap:34px;text-align:left}
@@ -215,10 +224,10 @@ form{max-width:500px;margin:44px auto 0;display:grid;gap:34px;text-align:left}
 .otherbox{margin-top:24px}
 .pick.chips{display:flex;flex-wrap:wrap;gap:10px}
 .chips label{min-height:46px;padding:0 16px 0 14px;gap:10px}
-input,textarea{font:400 18px/1.4 var(--serif)!important;letter-spacing:0;font-variant-numeric:lining-nums}
+input,textarea{font:400 18px/1.4 var(--serif)!important;letter-spacing:0;font-variant-numeric:lining-nums!important}
 form [hidden]{display:none!important}
-label,legend{display:block;text-wrap:balance;font:600 21px/1.3 var(--title);letter-spacing:.01em;padding:0}
-.pick label{font:400 18px/1.4 var(--serif);letter-spacing:0}
+label,legend{display:block;text-wrap:balance;font:500 18px/1.4 var(--serif);letter-spacing:.02em;padding:0}
+.pick label{font:400 17px/1.4 var(--serif);letter-spacing:0}
 input:not([type=radio],[type=checkbox]),textarea{display:block;width:100%;min-height:48px;margin-top:4px;padding:8px 2px;font:inherit;color:inherit;border:0;border-bottom:1px solid var(--line);border-radius:0;background:none}
 input:not([type=radio],[type=checkbox]):focus,textarea:focus{outline:0;border-bottom-color:var(--ink);box-shadow:0 2px 0 var(--pink-deep)}
 textarea{resize:vertical}
@@ -255,8 +264,7 @@ footer button{font:inherit;color:inherit;background:none;border:0;border-bottom:
  .chips label:last-child{grid-column:1/-1}
  #gift{width:calc(100% + 40px);margin-inline:-20px}
  #gift p{font-size:7.4vw}
- .vines h2{font-size:clamp(34px,10.6vw,60px)}
- #story .tale{margin-top:-4px;font-size:17px;line-height:1.6}
+ #story .tale{margin-top:-4px;font-size:16.5px;line-height:1.85}
 }
 @media(prefers-reduced-motion:no-preference){
  /* Everything waits a moment after opening, so the 3D card hands over to a card at rest */
@@ -316,7 +324,7 @@ footer button{font:inherit;color:inherit;background:none;border:0;border-bottom:
 </section>
 
 <section id="date" class="band bloom">
- <h2>Until we celebrate</h2>
+ <h2><span>Until we</span> celebrate</h2>
  <dl id="count">
   <div><dt>days</dt><dd></dd></div><div><dt>hours</dt><dd></dd></div><div><dt>minutes</dt><dd></dd></div><div><dt>seconds</dt><dd></dd></div>
  </dl>
@@ -348,7 +356,7 @@ footer button{font:inherit;color:inherit;background:none;border:0;border-bottom:
 <i class="strand"></i>
 
 <section id="venue" class="band">
- <h2>North Mymms Park</h2>
+ <h2><span>North Mymms</span> Park</h2>
  <address>Hatfield, AL9 7TH</address>
  <figure id="film">
   <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -373,8 +381,8 @@ footer button{font:inherit;color:inherit;background:none;border:0;border-bottom:
 
 <section id="story" class="band page">
  <details>
-  <summary><h2>Our Story</h2><span class="tap"></span></summary>
-  <p class="tale">For two years we shared the same school bus, never knowing what Allah had already written for us. We met in 2020 at St George's, University of London, and became good friends. Our paths stayed entwined, leading us both home to Essex and to the same medical school. There, in our second year, Allah allowed our hearts to meet, and the rest is history.</p>
+  <summary><h2><span>Our</span> Story</h2><span class="tap"></span></summary>
+  <p class="tale"><b>For two years</b> we shared the same school bus, never knowing what Allah had already written for us. We met in 2020 at St George's, University of London, and became good friends. Our paths stayed entwined, leading us both home to Essex and to the same medical school. There, in our second year, Allah allowed our hearts to meet, and the rest is history.</p>
   <figure id="map">
    <svg viewBox="0 0 600 926" role="img" aria-label="Map of us: St George's, University of London, where we met. Anglia Ruskin University, our medical school in Essex. North Mymms Park, our wedding.">
     <defs><path id="mf" d="M300 6C286 58 258 78 222 86C174 97 142 108 130 148C84 146 50 170 43 220C20 228 8 248 8 284V884C8 908 19 918 38 918H562C581 918 592 908 592 884V284C592 248 580 228 557 220C550 170 516 146 470 148C458 108 426 97 378 86C342 78 314 58 300 6Z"/><clipPath id="mc"><use href="#mf"/></clipPath>
@@ -391,7 +399,7 @@ footer button{font:inherit;color:inherit;background:none;border:0;border-bottom:
     <path id="mr" d="M-10 668C60 690 96 640 150 646C214 653 214 716 276 712C338 708 330 642 392 640C452 638 452 694 506 694C548 694 570 668 612 664" fill="none"/><text class="r" dy="6"><textPath href="#mr" startOffset="8%">River Thames</textPath></text>
     <g mask="url(#mm)" fill="none" stroke-linecap="round" stroke-dasharray="0 10.5"><path d="M218 800C330 750 392 690 356 618S246 540 292 466S376 398 436 394C410 318 336 288 294 316S230 346 172 352" stroke="#a9706e" stroke-width="8.6" transform="translate(.8 1.3)"/><path d="M218 800C330 750 392 690 356 618S246 540 292 466S376 398 436 394C410 318 336 288 294 316S230 346 172 352" stroke="#d9a5a2" stroke-width="7.8"/><path d="M218 800C330 750 392 690 356 618S246 540 292 466S376 398 436 394C410 318 336 288 294 316S230 346 172 352" stroke="#fff" stroke-opacity=".85" stroke-width="2.8" transform="translate(-1.3 -1.5)"/></g>
     <g class="pins"><g transform="translate(172 354) scale(1.2)"><path d="M-76 2V-46L-72 -76H-54L-30 -72L0 -60L30 -72L54 -76H72L76 -46V2Z" fill="#a08c7a" fill-opacity=".38" stroke="#a08c7a" stroke-opacity=".38" stroke-width="15" stroke-linejoin="round" transform="translate(2 3)"/><path d="M-76 2V-46L-72 -76H-54L-30 -72L0 -60L30 -72L54 -76H72L76 -46V2Z" fill="#fffaf4" stroke="#fffaf4" stroke-width="15" stroke-linejoin="round"/><g fill="none" stroke="#2a2320" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M-23 0V-36H23V0Z" fill="#e9c4c0"/><path d="M-26 -36H26M-7 0V-16Q0 -24 7 -16V0M-18 -28h7v12h-7zM11 -28h7v12h-7zM-10 -36V-58H-4V-36M4 -36V-58H10V-36M-12 -58H-2M2 -58H12"/><path d="M-70 0V-44L-65 -44L-65 -51L-59 -51L-52 -62L-45 -51L-39 -51L-39 -44L-34 -44V0Z" fill="#e9c4c0"/><path d="M-60 -34h16v11h-16ZM-52 -34v11M-60 -15h16v9h-16ZM-52 -15v9"/><path d="M-34 0V-52H-23V0M-35 -52H-22C-22 -62 -28.5 -62 -28.5 -71C-28.5 -62 -35 -62 -35 -52" fill="#fffaf4"/><path d="M-70 -46V-74h5V-53M-62 -57V-78h5V-58M-71 -74h7M-63 -78h7"/><path d="M70 0V-44L65 -44L65 -51L59 -51L52 -62L45 -51L39 -51L39 -44L34 -44V0Z" fill="#e9c4c0"/><path d="M60 -34h-16v11h16ZM52 -34v11M60 -15h-16v9h16ZM52 -15v9"/><path d="M34 0V-52H23V0M35 -52H22C22 -62 28.5 -62 28.5 -71C28.5 -62 35 -62 35 -52" fill="#fffaf4"/><path d="M70 -46V-74h-5V-53M62 -57V-78h-5V-58M71 -74h-7M63 -78h-7"/><path d="M-78 0H78"/></g></g><g transform="translate(436 390) scale(1.2)"><path d="M0 14C-46 -14 -34 -58 -8 -48L0 -40L8 -48C34 -58 44 -18 30 -2L36 6L28 32L14 36L0 30Z" fill="#a08c7a" fill-opacity=".38" stroke="#a08c7a" stroke-opacity=".38" stroke-width="15" stroke-linejoin="round" transform="translate(2 3)"/><path d="M0 14C-46 -14 -34 -58 -8 -48L0 -40L8 -48C34 -58 44 -18 30 -2L36 6L28 32L14 36L0 30Z" fill="#fffaf4" stroke="#fffaf4" stroke-width="15" stroke-linejoin="round"/><g fill="none" stroke="#2a2320" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M0 12C-44 -14 -32 -56 -8 -46C-3 -44 0 -38 0 -34C0 -38 3 -44 8 -46C32 -56 44 -14 0 12Z" fill="#e9c4c0"/><path d="M0 12V20Q0 32 14 32Q28 32 28 18V12"/><circle cx="28" cy="5" r="7" fill="#fffaf4"/><circle cx="28" cy="5" r="2.4"/><path d="M-20 -22H-11L-6 -33L1 -11L6 -22H19"/></g></g><g transform="translate(218 798) scale(1.2)"><path d="M-46 -26L0 -48L46 -26L40 18H30L0 16L-26 8L-27 -14Z" fill="#a08c7a" fill-opacity=".38" stroke="#a08c7a" stroke-opacity=".38" stroke-width="15" stroke-linejoin="round" transform="translate(2 3)"/><path d="M-46 -26L0 -48L46 -26L40 18H30L0 16L-26 8L-27 -14Z" fill="#fffaf4" stroke="#fffaf4" stroke-width="15" stroke-linejoin="round"/><g fill="none" stroke="#2a2320" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M-44 -26L0 -46L44 -26L0 -6Z" fill="#e9c4c0"/><path d="M-25 -17V6Q0 20 25 6V-17" fill="#fffaf4"/><path d="M0 -26L36 -20V4M36 4l-4 12h8ZM-44 -26L0 -6L44 -26"/></g></g></g>
-    <g text-anchor="middle"><text x="172" y="392" class="n">North Mymms Park</text><text x="172" y="415" class="s">our wedding</text><text x="436" y="456" class="n">Anglia Ruskin</text><text x="436" y="480" class="n">University</text><text x="436" y="503" class="s">medical school, Essex</text><text x="218" y="848" class="n">St George's,</text><text x="218" y="872" class="n">University of London</text><text x="218" y="895" class="s">where we met</text><text x="300" y="220" class="s">London, Hertfordshire and Essex</text><text x="300" y="168" class="t">Map of Us</text></g>
+    <g text-anchor="middle"><text x="172" y="392" class="n">North Mymms Park</text><text x="172" y="415" class="s">our wedding</text><text x="436" y="456" class="n">Anglia Ruskin</text><text x="436" y="480" class="n">University</text><text x="436" y="503" class="s">medical school, Essex</text><text x="218" y="848" class="n">St George's,</text><text x="218" y="872" class="n">University of London</text><text x="218" y="895" class="s">where we met</text><text x="300" y="220" class="s">London, Hertfordshire and Essex</text><text x="300" y="168" class="t"><tspan class="p">Map of</tspan><tspan dx="20">US</tspan></text></g>
     <g fill="none" stroke-linejoin="round"><use class="lo" href="#mf" stroke="#8a7664" stroke-opacity=".5" stroke-width="14"/><use class="hi" href="#mf" stroke="#fffaf4" stroke-width="14"/><use href="#mf" stroke="#ece3da" stroke-width="13"/><use class="lo" href="#mf" stroke="#a08e7e" stroke-width="6.4" stroke-dasharray="0 11" stroke-linecap="round"/><use href="#mf" stroke="#fffaf4" stroke-width="5.8" stroke-dasharray="0 11" stroke-linecap="round"/></g>
    </svg>
   </figure>
@@ -404,17 +412,21 @@ footer button{font:inherit;color:inherit;background:none;border:0;border-bottom:
  <h2 class="sr">Wedding details</h2>
  <div id="folio">
   <div class="inside" inert>
+   <h3><span>The</span> Details</h3>
    <dl>
-    <div><dt>Date</dt><dd>Saturday July 24th 2027</dd></div>
-    <div><dt>Time</dt><dd>2 pm</dd></div>
-    <div><dt>Venue</dt><dd>North Mymms Park<br>Hatfield, AL9 7TH</dd></div>
-    <div><dt>Reply by</dt><dd>April 30th 2027</dd></div>
-    <div><dt>Dress code</dt><dd>Gentlemen: formal or black tie<br>Ladies: formal Pakistani attire</dd></div>
-    <div><dt>Parking</dt><dd>Free on-site parking</dd></div>
+    <div class="half"><dt>Date</dt><dd>Saturday<br>July 24th 2027</dd></div>
+    <div class="half"><dt>Time</dt><dd>2 pm</dd></div>
+    <div class="line"></div>
+    <div class="wide"><dt>Venue</dt><dd><span class="name">North Mymms Park</span>Hatfield, AL9 7TH</dd></div>
+    <div class="line"></div>
+    <div class="wide"><dt>Dress code</dt><dd><i>Gentlemen:</i> formal or black tie<br><i>Ladies:</i> formal Pakistani attire</dd></div>
+    <div class="line"></div>
+    <div class="half"><dt>Reply by</dt><dd>April 30th 2027</dd></div>
+    <div class="half"><dt>Parking</dt><dd>Free on-site parking</dd></div>
    </dl>
    <button class="shut" type="button">Tap to close</button>
   </div>
-  <button class="doors" type="button" aria-label="Open the wedding details" aria-expanded="false"><span class="door l"><span class="face"><span class="t">Wedding<br>Details</span><span class="rule"></span><span class="tap">Tap to open</span></span></span><span class="door r"><span class="face"><span class="t">Wedding<br>Details</span><span class="rule"></span><span class="tap">Tap to open</span></span></span><img src="assets/seal-pink.png" alt="" width="303" height="297"></button>
+  <button class="doors" type="button" aria-label="Open the wedding details" aria-expanded="false"><span class="door l"><span class="face"><span class="t"><span>Wedding</span> Details</span><span class="rule"></span><span class="tap">Tap to open</span></span></span><span class="door r"><span class="face"><span class="t"><span>Wedding</span> Details</span><span class="rule"></span><span class="tap">Tap to open</span></span></span><img src="assets/seal-pink.png" alt="" width="303" height="297"></button>
  </div>
 </section>
 
