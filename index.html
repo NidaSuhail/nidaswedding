@@ -491,6 +491,11 @@ let onScreen=false;
 const roll=()=>{if(wanted&&onScreen)film.play().catch(()=>{}); else film.pause();};
 new IntersectionObserver(([e])=>{onScreen=e.isIntersecting; roll();},{threshold:.15}).observe(film);
 pause.onclick=()=>{wanted=film.paused; roll();};
+// Phones can refuse or stop the film (battery saver, switching apps), so try again on return and on any touch
+addEventListener('pageshow',roll); document.addEventListener('visibilitychange',()=>{if(!document.hidden)roll();});
+// The tap on the envelope is what lets phones start the film by itself later
+$('#open').addEventListener('click',()=>{film.play().catch(()=>{}); roll();});
+addEventListener('pointerup',e=>{if(!pause.contains(e.target))roll();});
 
 // Eases a value toward its target at the same speed on 60Hz and 120Hz screens
 const damp=(from,to,rate,dt)=>to+(from-to)*Math.exp(-rate*dt);
