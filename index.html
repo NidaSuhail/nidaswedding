@@ -18,7 +18,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400&family=Pinyon+Script&family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light;--linen:#e9dfd6;--light:#fffaf4;--shade:#b9a797;--ink:#1b1613;--line:#6f6a64;
 /* One accent: the dusty pink from the wedding flowers, in three depths */
@@ -27,7 +27,9 @@
 /* Apple's springs. smooth and snappy are fitted beziers, which iPhones run at full frame rate; pop keeps the real overshoot for small feedback */
 --smooth:cubic-bezier(.226,.172,.148,1);--snappy:cubic-bezier(.222,.059,.307,.995);
 --pop:linear(0,.146,.423,.685,.874,.984,1.034,1.046,1.039,1.027,1.014,1.006,1.001,.998,.998,.998,.999,.999,1,1,1);
---stage:radial-gradient(ellipse at 50% 38%,#a58a6c,#6f5640 52%,#38291c);--script:"Pinyon Script","Snell Roundhand",cursive;--serif:"PT Serif",Georgia,serif}
+--stage:radial-gradient(ellipse at 50% 38%,#a58a6c,#6f5640 52%,#38291c);--script:"Pinyon Script","Snell Roundhand",cursive;--serif:"PT Serif",Georgia,serif;
+/* Script is for names and flourishes. Anything a guest must read at a glance uses --title. */
+--title:"Cormorant Garamond","Cochin","PT Serif",Georgia,serif}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--linen) url(assets/linen.jpg) 0 0/130px;color:var(--ink);font:400 18px/1.6 var(--serif);overflow-x:clip}
@@ -103,10 +105,10 @@ a{color:inherit}
 #count div{display:flex;flex-direction:column-reverse;justify-content:center;width:clamp(72px,19vw,168px);aspect-ratio:.74;border-radius:99px 99px 20px 20px;background:url(assets/linen.jpg) 0 0/130px;box-shadow:var(--raise);position:relative;padding:12px 0 10px}
 /* Pearls are drawn, because iPhones turn a dotted border into squares */
 #count div::after{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 74 100%22%3E%3Cpath d=%22M5.5 37A31.5 31.5 0 0 1 68.5 37V91A3.5 3.5 0 0 1 65 94.5H9A3.5 3.5 0 0 1 5.5 91Z%22 fill=%22none%22 stroke=%22%23b3a293%22 stroke-width=%222.3%22 stroke-linecap=%22round%22 stroke-dasharray=%220 4.2805%22 transform=%22translate%28.35 .45%29%22/%3E%3Cpath d=%22M5.5 37A31.5 31.5 0 0 1 68.5 37V91A3.5 3.5 0 0 1 65 94.5H9A3.5 3.5 0 0 1 5.5 91Z%22 fill=%22none%22 stroke=%22%23fffaf4%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-dasharray=%220 4.2805%22/%3E%3C/svg%3E") 0 0/100% 100%}
-#count dd{font:400 clamp(27px,6vw,58px)/1.1 var(--serif);font-variant-numeric:tabular-nums lining-nums}
+#count dd{font:500 clamp(32px,6.8vw,66px)/1 var(--title);font-variant-numeric:tabular-nums lining-nums}
 #count dt{font-size:clamp(13px,1.8vw,17px)}
 .date{font-size:clamp(21px,3vw,28px)}
-.date strong{display:flex;align-items:center;justify-content:center;gap:clamp(16px,3vw,30px);margin-top:10px;font:400 clamp(66px,12vw,112px)/1.1 var(--script);white-space:nowrap}
+.date strong{display:flex;align-items:center;justify-content:center;gap:clamp(16px,3vw,30px);margin-top:10px;font:500 clamp(54px,10vw,92px)/1.1 var(--title);font-variant-numeric:lining-nums;white-space:nowrap}
 .date strong::before,.date strong::after{content:"";width:clamp(34px,9vw,110px);height:2px;border-radius:2px;background:var(--pink-deep)}
 
 #cal{margin-top:34px}
@@ -139,16 +141,16 @@ a{color:inherit}
 .page .tap{display:block;font-size:15px;letter-spacing:.05em;line-height:1.4}
 #story .tap::before{content:"Tap to open"}
 #story [open] .tap::before{content:"Tap to close"}
-#story summary{--s:min(440px,100vw - 36px);width:var(--s);margin:0 0 0 calc(50% - var(--s)/2);aspect-ratio:880/820;background:url(assets/heart.png) 0 0/100% 100%}
+#story summary{--s:min(490px,100vw - 12px);width:var(--s);margin:0 0 0 calc(50% - var(--s)/2);aspect-ratio:880/820;background:url(assets/heart.png) 0 0/100% 100%}
 #story summary>*{position:absolute;inset-inline:0;text-align:center}
-#story summary h2{top:38%;font-size:min(64px,14vw)!important;line-height:1}
+#story summary h2{top:38%;font:500 min(57px,12.4vw)/1 var(--title)!important}
 #story .tap{top:55.5%;font-size:min(15px,4vw)}
 #story .tale{max-width:31em;margin:30px auto 0;font-size:19px;line-height:1.75;text-wrap:pretty}
 #map{width:min(540px,100vw - 28px);margin:64px 0 0 calc(50% - min(540px,100vw - 28px)/2)}
 #map svg{display:block;width:100%;height:auto;overflow:visible}
 #map text{fill:var(--ink);font-family:var(--serif);paint-order:stroke;stroke:#fbf6f0;stroke-width:7px;stroke-linejoin:round}
 #map .n{font-size:21px;font-weight:700}#map .s{font-size:19px;font-style:italic}
-#map .t{font:400 72px var(--script);stroke:none}
+#map .t{font:500 62px var(--title);stroke:none}
 #map .r{font-size:17px;font-style:italic;letter-spacing:.14em;stroke:none;fill:#7d4f4d}
 #map .draw{stroke-dasharray:1;transition:stroke-dashoffset 3.2s var(--smooth) .5s}
 #map.wait .draw{stroke-dashoffset:1}
@@ -156,7 +158,7 @@ a{color:inherit}
 #folio{--s:min(400px,100vw - 44px);position:relative;width:var(--s);margin:0 0 0 calc(50% - var(--s)/2);perspective:1500px;container-type:inline-size;transition:translate .56s var(--smooth)}
 #folio .inside{position:relative;min-height:calc(var(--s)*1.68);padding:7cqw 4cqw 5cqw;display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:12px;background:url(assets/linen.jpg) 0 0/130px;box-shadow:0 14px 34px #8a786777,0 2px 5px #8a786755}
 #folio dl{flex:1;display:flex;flex-direction:column;justify-content:space-between;gap:14px}
-#folio dt{font:400 max(29px,8.4cqw)/1.15 var(--script)}
+#folio dt{font:600 max(25px,7.2cqw)/1.15 var(--title);letter-spacing:.02em}
 #folio dt::after{content:"";display:block;width:44px;height:1px;margin:5px auto 6px;background:var(--pink-deep)}
 #folio dd{font-size:max(16px,4.7cqw);line-height:1.4}
 #folio .shut{position:relative;padding:3px 14px;border:0;background:none;color:inherit;font:400 15px var(--serif);letter-spacing:.05em;cursor:pointer;text-decoration:underline;text-decoration-color:var(--pink-deep);text-underline-offset:5px}
@@ -168,7 +170,7 @@ a{color:inherit}
 #folio .door.r::after{background:linear-gradient(270deg,#fffaf400 98.6%,#fffaf4dd)}
 #folio .face{position:absolute;top:0;bottom:0;left:0;width:var(--s);background:url(assets/art.jpg) 0 0/100% 100%}
 #folio .door.r .face{left:auto;right:0}
-#folio .face .t{position:absolute;inset:27% 0 auto;font:400 17cqw/.98 var(--script)}
+#folio .face .t{position:absolute;inset:27.5% 0 auto;font:500 14.5cqw/1 var(--title)}
 #folio .face .rule{position:absolute;left:calc(50% - 22px);top:72.5%;width:44px;height:1px;background:var(--pink-deep)}
 #folio .face .tap{position:absolute;inset:75% 0 auto}
 #folio img{position:absolute;left:36%;top:49.5%;width:28%;height:auto;filter:drop-shadow(0 6px 8px #6f4a4866);transition:transform .7s var(--smooth),opacity .4s linear}
@@ -184,7 +186,7 @@ a{color:inherit}
 #folio.open .inside>*{transition-delay:.55s}
 
 /* Program: a fine ribbon winds down the day, words on one side and a drawing on the other */
-#program h2{font:400 clamp(34px,6vw,52px)/1 var(--serif);letter-spacing:.16em;text-transform:uppercase;padding-left:.16em}
+#program h2{font:500 clamp(40px,7vw,60px)/1 var(--title);letter-spacing:.16em;text-transform:uppercase;padding-left:.16em}
 #program h2 span{display:block;margin-bottom:-.12em;font:400 1.5em/1 var(--script);letter-spacing:0;text-transform:none}
 #program .day{--s:min(560px,100vw - 96px);position:relative;width:var(--s);margin:40px 0 0 calc(50% - var(--s)/2)}
 #program ol{list-style:none;margin:0;padding:0}
@@ -195,14 +197,14 @@ a{color:inherit}
 #program .f{fill:var(--pink-light)}#program .w{fill:#f1e8df}
 #program li::before{content:"";position:absolute;left:calc(41% - 5px);top:calc(50% - 5px);width:10px;height:10px;border-radius:50%;background:var(--pink-deep);box-shadow:0 0 0 4px #efe6dd}
 #program li:nth-child(even)::before{left:calc(59% - 5px)}
-#program b{display:block;font:400 clamp(33px,8.6vw,42px)/1.05 var(--script);white-space:nowrap}
+#program b{display:block;font:600 clamp(28px,7.4vw,36px)/1.05 var(--title);font-variant-numeric:lining-nums;white-space:nowrap}
 #program li span{display:block;margin-top:5px;font-size:clamp(16px,2.4vw,19px);line-height:1.35;text-wrap:balance}
 #flow{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:var(--pink-deep);transition:clip-path 3s var(--smooth)}
 #flow path{vector-effect:non-scaling-stroke;stroke-width:1.6}#flow path:first-child{stroke:var(--pink);stroke-width:1}
 #flow.wait{opacity:1;translate:none;clip-path:inset(0 0 100%)}
 
 /* Reply */
-#rsvp{display:flex;align-items:center;justify-content:center;gap:clamp(16px,3vw,30px);font:400 clamp(44px,7.5vw,72px)/1.1 var(--serif)!important;letter-spacing:.16em}
+#rsvp{display:flex;align-items:center;justify-content:center;gap:clamp(16px,3vw,30px);font:500 clamp(50px,8vw,78px)/1.1 var(--title)!important;letter-spacing:.16em}
 #rsvp span{margin-right:-.16em}
 #rsvp::before,#rsvp::after{content:"";width:clamp(34px,9vw,110px);height:2px;background:var(--pink-deep)}
 #reply-band .by{margin-top:14px;font-size:clamp(19px,2.6vw,23px)}
@@ -213,9 +215,10 @@ form{max-width:500px;margin:44px auto 0;display:grid;gap:34px;text-align:left}
 .otherbox{margin-top:24px}
 .pick.chips{display:flex;flex-wrap:wrap;gap:10px}
 .chips label{min-height:46px;padding:0 16px 0 14px;gap:10px}
-input,textarea{font-weight:400!important}
+input,textarea{font:400 18px/1.4 var(--serif)!important;letter-spacing:0;font-variant-numeric:lining-nums}
 form [hidden]{display:none!important}
-label,legend{display:block;font-weight:700;padding:0}
+label,legend{display:block;text-wrap:balance;font:600 21px/1.3 var(--title);letter-spacing:.01em;padding:0}
+.pick label{font:400 18px/1.4 var(--serif);letter-spacing:0}
 input:not([type=radio],[type=checkbox]),textarea{display:block;width:100%;min-height:48px;margin-top:4px;padding:8px 2px;font:inherit;color:inherit;border:0;border-bottom:1px solid var(--line);border-radius:0;background:none}
 input:not([type=radio],[type=checkbox]):focus,textarea:focus{outline:0;border-bottom-color:var(--ink);box-shadow:0 2px 0 var(--pink-deep)}
 textarea{resize:vertical}
@@ -253,7 +256,7 @@ footer button{font:inherit;color:inherit;background:none;border:0;border-bottom:
  #gift{width:calc(100% + 40px);margin-inline:-20px}
  #gift p{font-size:7.4vw}
  .vines h2{font-size:clamp(34px,10.6vw,60px)}
- #story .tale{margin-top:16px;font-size:17px;line-height:1.6}
+ #story .tale{margin-top:-4px;font-size:17px;line-height:1.6}
 }
 @media(prefers-reduced-motion:no-preference){
  /* Everything waits a moment after opening, so the 3D card hands over to a card at rest */
@@ -338,7 +341,7 @@ footer button{font:inherit;color:inherit;background:none;border:0;border-bottom:
   <li><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M25 46V16L49 10V40M25 23L49 17"/><ellipse class="f" cx="19" cy="47" rx="6.5" ry="5" transform="rotate(-18 19 47)"/><ellipse class="f" cx="43" cy="41" rx="6.5" ry="5" transform="rotate(-18 43 41)"/><path class="f" d="M12 27C6 22 9 17 12 21C15 17 18 22 12 27Z"/><path d="M55 50V57M51.500 53.500H58.500"/></svg><p><b>4 pm</b><span>Live music &amp; canapés</span></p></li>
   <li><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M14 58V30Q14 8 32 8T50 30V58M19 58V31Q19 13 32 13T45 31V58M9 58H55"/><path class="f" d="M32 46C22 38 27 30 32 36C37 30 42 38 32 46Z"/><g class="f"><circle cx="15" cy="23" r="4.500"/><circle cx="21" cy="13.500" r="5"/><circle cx="32" cy="9" r="5.500"/><circle cx="43" cy="13.500" r="5"/><circle cx="49" cy="23" r="4.500"/></g><path d="M12 31Q7 32 7 37Q12 37 12 31M52 31Q57 32 57 37Q52 37 52 31"/></svg><p><b>6 pm</b><span>Bride &amp; groom walima entrance</span></p></li>
   <li><svg viewBox="0 0 64 64" aria-hidden="true"><path class="f" d="M12 42Q12 21 32 21T52 42Z"/><circle cx="32" cy="17.500" r="3.500"/><path d="M7 42H57M12 47H52M19 37Q20 29 28 27M25 11Q22 8 25 5M32 10Q29 7 32 4M39 11Q36 8 39 5"/></svg><p><b>7 pm</b><span>Dinner</span></p></li>
-  <li><svg viewBox="0 0 64 64" aria-hidden="true"><path class="f" d="M10 44V36Q10 33 14 32L19 31Q23 20 33 20Q44 20 47 31Q55 32 55 38V44Z"/><path d="M19 31H47M33 20V44M37 35H41"/><circle class="w" cx="20" cy="45" r="6"/><circle class="w" cx="45" cy="45" r="6"/><circle cx="20" cy="45" r="2"/><circle cx="45" cy="45" r="2"/><path class="f" d="M52 18C46 13 49 8 52 12C55 8 58 13 52 18Z"/><path d="M10 42Q6 43 4 47M10 44Q7 47 7 51M4 47h-2M7 51h-2"/></svg><p><b>10:30 pm</b><span>Ruksati</span></p></li>
+  <li><svg viewBox="0 0 64 64" aria-hidden="true"><path class="f" d="M10 44V36Q10 33 14 32L19 31Q23 20 33 20Q44 20 47 31Q55 32 55 38V44Z"/><path d="M19 31H47M33 20V44M37 35H41"/><circle class="w" cx="20" cy="45" r="6"/><circle class="w" cx="45" cy="45" r="6"/><circle cx="20" cy="45" r="2"/><circle cx="45" cy="45" r="2"/><path class="f" d="M52 18C46 13 49 8 52 12C55 8 58 13 52 18Z"/><path d="M10 42Q6 43 4 47M10 44Q7 47 7 51M4 47h-2M7 51h-2"/></svg><p><b>10:30 pm</b><span>Rukhsati</span></p></li>
  </ol></div>
 </section>
 
@@ -354,7 +357,9 @@ footer button{font:inherit;color:inherit;background:none;border:0;border-bottom:
    <clipPath id="cliptall" clipPathUnits="objectBoundingBox"><path transform="scale(.001 0.00080000)" d="M500 6C476 72 430 100 370 112C290 126 236 140 216 196C140 194 84 226 72 296C34 306 12 334 12 384V1190C12 1222 30 1238 62 1238H938C970 1238 988 1222 988 1190V384C988 334 966 306 928 296C916 226 860 194 784 196C764 140 710 126 630 112C570 100 524 72 500 6Z"/></clipPath>
   </defs></svg>
   <video muted loop playsinline preload="none" poster="assets/venue.jpg" aria-label="North Mymms Park from the air, then the walk through the gates to the house">
-   <source src="assets/venue-small.mp4" type="video/mp4" media="(max-width:900px)">
+   <source src="assets/venue-phone.mp4" type='video/mp4; codecs="hvc1.1.6.L123.90"' media="(max-width:700px)">
+   <source src="assets/venue-phone-h264.mp4" type="video/mp4" media="(max-width:700px)">
+   <source src="assets/venue-hd.mp4" type='video/mp4; codecs="hvc1.1.6.L123.90"'>
    <source src="assets/venue.mp4" type="video/mp4">
   </video>
   <svg class="w" viewBox="0 0 1000 620" aria-hidden="true"><use class="lo" href="#wide" stroke="#8a7664" stroke-opacity=".5" stroke-width="20"/><use class="hi" href="#wide" stroke="#fffaf4" stroke-width="20"/><use href="#wide" stroke="#ece3da" stroke-width="18"/><use class="lo" href="#wide" stroke="#a08e7e" stroke-width="8.4" stroke-dasharray="0 15" stroke-linecap="round"/><use href="#wide" stroke="#fffaf4" stroke-width="7.6" stroke-dasharray="0 15" stroke-linecap="round"/></svg>
