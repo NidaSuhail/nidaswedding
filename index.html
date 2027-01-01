@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nida &amp; Aamaan's wedding</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Dr. Suhail Chughtai &amp; Mrs Zibaish Suhail warmly invite you to the wedding of Nida Suhail and Aamaan Sherazi, Saturday 24 July 2027.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nidasuhail.github.io/nidaswedding/">
+<meta property="og:title" content="You're invited: Nida &amp; Aamaan's wedding">
+<meta property="og:description" content="Saturday July 24th 2027 at 2 pm, North Mymms Park. Tap to open your invitation.">
+<meta property="og:image" content="https://nidasuhail.github.io/nidaswedding/assets/preview-wedding.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="An ivory embossed envelope with a gold wax seal and falling pink petals">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400&family=Pinyon+Script&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--linen:#e9dfd6;--light:#fffaf4;--shade:#b9a797;--ink:#1b1613;--line:#6f6a64;
+/* One accent: the dusty pink from the wedding flowers, in three depths */
+--pink:#d9a5a2;--pink-light:#e9c4c0;--pink-deep:#c48886;
+--raise:-1px -1px 0 #fffaf4,1px 1px 0 #b9a797,-2px -2px 3px #fffaf4,3px 3px 4px #a08c7a66;--press:inset 1px 1px 2px #a08c7a99,inset -1px -1px 1px #fffaf4;
+/* Apple's springs. smooth and snappy are fitted beziers, which iPhones run at full frame rate; pop keeps the real overshoot for small feedback */
+--smooth:cubic-bezier(.226,.172,.148,1);--snappy:cubic-bezier(.222,.059,.307,.995);
+--pop:linear(0,.146,.423,.685,.874,.984,1.034,1.046,1.039,1.027,1.014,1.006,1.001,.998,.998,.998,.999,.999,1,1,1);
+--stage:radial-gradient(ellipse at 50% 38%,#a58a6c,#6f5640 52%,#38291c);--script:"Pinyon Script","Snell Roundhand",cursive;--serif:"PT Serif",Georgia,serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--linen) url(assets/linen.jpg) 0 0/130px;color:var(--ink);font:400 18px/1.6 var(--serif);overflow-x:clip}
+body.sealed{overflow:hidden}
+h2,p,dl,dd,fieldset{margin:0;padding:0;border:0}
+h2{font:400 clamp(50px,9vw,88px)/1.05 var(--script)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:4px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.band{position:relative;padding:clamp(48px,7vw,90px) max(5vw,20px);text-align:center;overflow:hidden}
+.band>*{position:relative;z-index:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 32px;border:1px solid var(--ink);border-radius:2px;font:400 18px var(--serif);text-decoration:none;cursor:pointer;color:var(--ink);background:none}
+.btn:hover{background:var(--pink-light)}
+.btn.main{background:var(--pink);border-color:var(--pink);min-height:58px;font-size:20px}
+.btn.main:hover{background:var(--pink-deep);border-color:var(--pink-deep)}
+.btn,#pause,#again{transition:translate .56s var(--smooth),scale .7s var(--pop),background .3s var(--smooth),color .3s var(--smooth),border-color .3s var(--smooth)}
+.pull:not(:active){transition-duration:.25s,.7s,.3s,.3s,.3s!important}
+.pick label{transition:scale .7s var(--pop),background .3s var(--smooth),color .3s var(--smooth),border-color .3s var(--smooth)}
+.pick label:active{scale:.97;transition-duration:.1s}
+.btn.main{gap:0}
+.btn:active{scale:.955;transition-duration:.1s;background:var(--pink-deep)}
+.btn.main:disabled{cursor:progress;background:#a86f6e;border-color:#a86f6e;color:#fffaf4}
+.btn.main:active{background:#a86f6e;border-color:#a86f6e;transition-duration:.1s}
+.btn.main svg{width:0;height:20px;overflow:visible;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:26;stroke-dashoffset:26;transition:width .4s var(--snappy),margin .4s var(--snappy),stroke-dashoffset .56s var(--smooth) .15s}
+.btn.main.done{background:var(--ink);border-color:var(--ink);color:#fffaf4}
+.btn.main.done svg{width:22px;margin-right:12px;stroke-dashoffset:0}
+
+/* Embossed blooms cut from the invitation itself */
+.bloom::before,.bloom::after{content:"";position:absolute;top:0;width:min(46vw,430px);aspect-ratio:.72;background:url(assets/art.jpg) 0 0/222% auto;--m:radial-gradient(farthest-side at 0 0,#000 80%,#0000);--e:linear-gradient(#0000,#000 4%);-webkit-mask:var(--m),var(--e);-webkit-mask-composite:source-in;mask:var(--m),var(--e);mask-composite:intersect}
+.bloom::before{left:0}.bloom::after{right:0;background-position:100% 0;--m:radial-gradient(farthest-side at 100% 0,#000 80%,#0000)}
+.bloom.low::before,.bloom.low::after{--e:linear-gradient(0deg,#0000,#000 4%);top:auto;bottom:0;background-position:0 100%;--m:radial-gradient(farthest-side at 0 100%,#000 80%,#0000)}
+.bloom.low::after{background-position:100% 100%;--m:radial-gradient(farthest-side at 100% 100%,#000 80%,#0000)}
+
+/* The invitation's side vines run on down the page, a pearl strand links the sections */
+.vines{position:relative}
+.vines::before,.vines::after{content:"";position:absolute;top:0;bottom:0;left:0;width:var(--w);--w:clamp(46px,11vw,150px);background:url(assets/vine-left.jpg) 0 0/100% auto;--f:linear-gradient(#0000,#000 90px calc(100% - 90px),#0000);-webkit-mask:var(--f);mask:var(--f)}
+.vines::after{left:auto;right:0;background-image:url(assets/vine-right.jpg)}
+.strand{--n:8;display:block;width:14px;height:calc(var(--n)*14px);margin:0 auto;background:radial-gradient(circle at 5px 5px,#fff 0,#fff0 4px) 0 0/14px 14px,radial-gradient(circle at 7px 7px,var(--pink) 0 3px,#a9706e 5.6px,#0000 6.2px) 0 42px/14px 56px,radial-gradient(circle at 7px 7px,#f3ebe3 0 3px,#b3a59a 5.6px,#0000 6.2px) 0 0/14px 14px}
+@media(min-width:900px){main .strand{--n:12}}
+
+/* Light that follows the mouse. --lx and --ly point from the page toward the light. */
+.hi{transform:translate(calc(var(--lx,-.62)*2.4px),calc(var(--ly,-.78)*2.6px))}
+.lo{transform:translate(calc(var(--lx,-.62)*-2.6px),calc(var(--ly,-.78)*-2.8px))}
+.glow,.band>.glow{position:absolute;left:0;top:0;width:300px;height:300px;z-index:2;pointer-events:none;mix-blend-mode:color-dodge;background:radial-gradient(closest-side,#120c06,#0f0a05 25%,#090603 52%,#030201 78%,#000)}
+/* The glow blends with what is behind it, so these need paper of their own */
+.bloom,.vines{background:url(assets/linen.jpg) 0 0/130px}
+.bloom,.vines{isolation:isolate}
+.vines{overflow:clip}
+.bloom::before,.bloom::after,.vines::before,.vines::after{z-index:-1}
+
+/* Opening */
+#top{position:relative;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:space-between;overflow:clip;perspective:1400px;padding-top:2.5svh}
+#card{position:relative;width:min(100vw,(100svh - 150px)*941/1672);margin:auto 0;box-shadow:0 14px 34px #8a786799,0 2px 5px #8a786755;overflow:hidden}
+#invite{display:block;width:100%;height:auto}
+#card::after{content:"";position:absolute;inset:-20% -60%;background:linear-gradient(105deg,#fff0 42%,#ffffffa6 50%,#fff0 58%);transform:translateX(-75%)}
+.sealed #card,.sealed .petal{visibility:hidden}
+#cue{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;gap:8px;padding:12px 0 14px;text-decoration:none;font-size:18px}
+#cue .strand{--n:4;position:relative}
+#cue .strand::after{content:"";position:absolute;left:-4px;top:-4px;width:22px;height:22px;border-radius:50%;background:radial-gradient(circle at 36% 30%,#fff 8%,var(--pink) 48%,#a9706e);box-shadow:0 3px 6px #8a7867aa}
+.band>.petal,.petal{position:absolute;top:-40px;z-index:1;width:20px;height:26px;border-radius:90% 10% 80% 20%;background:linear-gradient(140deg,#fffaf4aa,#fff0 60%),var(--c);box-shadow:2px 4px 6px #8a786766;pointer-events:none;display:none}
+#stage{position:fixed;inset:0;z-index:9;background:var(--stage);transition:opacity .56s var(--smooth)}
+#stage::before{content:"";position:absolute;inset:0;background:url(assets/linen.jpg) 0 0/130px;opacity:0;transition:opacity 1.1s var(--smooth)}
+#stage.light::before{opacity:1}
+#stage[hidden]{display:none}
+#stage.done{opacity:0;pointer-events:none}
+#stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+#open{position:absolute;inset:0;width:100%;border:0;background:none;cursor:pointer;color:var(--light);font:400 20px var(--serif);display:flex;align-items:flex-end;justify-content:center;padding:0 20px max(3.2svh,18px);transition:opacity .4s}
+#open:focus-visible{outline:3px solid var(--light);outline-offset:-10px}
+.opening #open{opacity:0;pointer-events:none}
+
+/* Countdown */
+#count{display:flex;justify-content:center;flex-wrap:wrap;gap:clamp(12px,3vw,34px);margin:52px auto 44px}
+#count div{display:flex;flex-direction:column-reverse;justify-content:center;width:clamp(72px,19vw,168px);aspect-ratio:.74;border-radius:99px 99px 20px 20px;background:url(assets/linen.jpg) 0 0/130px;box-shadow:var(--raise);position:relative;padding:12px 0 10px}
+/* Pearls are drawn, because iPhones turn a dotted border into squares */
+#count div::after{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 74 100%22%3E%3Cpath d=%22M5.5 37A31.5 31.5 0 0 1 68.5 37V91A3.5 3.5 0 0 1 65 94.5H9A3.5 3.5 0 0 1 5.5 91Z%22 fill=%22none%22 stroke=%22%23b3a293%22 stroke-width=%222.3%22 stroke-linecap=%22round%22 stroke-dasharray=%220 4.2805%22 transform=%22translate%28.35 .45%29%22/%3E%3Cpath d=%22M5.5 37A31.5 31.5 0 0 1 68.5 37V91A3.5 3.5 0 0 1 65 94.5H9A3.5 3.5 0 0 1 5.5 91Z%22 fill=%22none%22 stroke=%22%23fffaf4%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-dasharray=%220 4.2805%22/%3E%3C/svg%3E") 0 0/100% 100%}
+#count dd{font:400 clamp(27px,6vw,58px)/1.1 var(--serif);font-variant-numeric:tabular-nums lining-nums}
+#count dt{font-size:clamp(13px,1.8vw,17px)}
+.date{font-size:clamp(21px,3vw,28px)}
+.date strong{display:flex;align-items:center;justify-content:center;gap:clamp(16px,3vw,30px);margin-top:10px;font:400 clamp(66px,12vw,112px)/1.1 var(--script);white-space:nowrap}
+.date strong::before,.date strong::after{content:"";width:clamp(34px,9vw,110px);height:2px;border-radius:2px;background:var(--pink-deep)}
+
+#cal{margin-top:34px}
+#cal summary{list-style:none}
+#cal summary::-webkit-details-marker{display:none}
+#cal[open] summary{background:var(--pink-light)}
+#cal div{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:14px}
+
+/* Venue */
+#venue address{font:400 clamp(20px,2.6vw,26px)/1.5 var(--serif);margin:18px 0 34px}
+/* The venue film sits in the invitation's arch, wider than the text so it feels grand */
+#film{position:relative;width:min(1120px,100vw - 2*clamp(46px,11vw,150px) - 24px);left:50%;translate:-50% 0;margin:34px 0 52px;aspect-ratio:1000/620}
+#venue>#film{z-index:3}
+#film video{display:block;width:100%;height:100%;object-fit:cover;clip-path:url(#clipwide)}
+#film>svg:not([width]){position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+#film .t{display:none}
+#pause{position:absolute;right:4.5%;bottom:7%;width:44px;height:44px;padding:0;display:grid;place-items:center;border:0;border-radius:50%;background:#fffaf4e6;color:var(--ink);cursor:pointer}
+#pause svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round}
+#pause .g{display:none;fill:currentColor;stroke-linejoin:round}
+#pause.off .p{display:none}#pause.off .g{display:block}
+#gift{position:relative;width:min(520px,100%);margin:44px auto 14px;aspect-ratio:560/280}
+#gift svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+#gift p{position:absolute;inset:27% 0 auto;font:400 clamp(34px,7.6vw,64px)/1.1 var(--script)}
+
+/* Our Story: a lace heart that opens when tapped */
+.page summary{position:relative;display:block;margin:0 auto;list-style:none;cursor:pointer;transition:translate .56s var(--smooth),scale .7s var(--pop)}
+.page summary::-webkit-details-marker{display:none}
+.page summary:active{scale:.97;transition-duration:.1s}
+.page summary:focus-visible{outline:2px solid var(--ink);outline-offset:6px}
+.page .tap{display:block;font-size:15px;letter-spacing:.05em;line-height:1.4}
+#story .tap::before{content:"Tap to open"}
+#story [open] .tap::before{content:"Tap to close"}
+#story summary{--s:min(440px,100vw - 36px);width:var(--s);margin:0 0 0 calc(50% - var(--s)/2);aspect-ratio:880/820;background:url(assets/heart.png) 0 0/100% 100%}
+#story summary>*{position:absolute;inset-inline:0;text-align:center}
+#story summary h2{top:38%;font-size:min(64px,14vw)!important;line-height:1}
+#story .tap{top:55.5%;font-size:min(15px,4vw)}
+#story .tale{max-width:31em;margin:30px auto 0;font-size:19px;line-height:1.75;text-wrap:pretty}
+#map{width:min(540px,100vw - 28px);margin:64px 0 0 calc(50% - min(540px,100vw - 28px)/2)}
+#map svg{display:block;width:100%;height:auto;overflow:visible}
+#map text{fill:var(--ink);font-family:var(--serif);paint-order:stroke;stroke:#fbf6f0;stroke-width:7px;stroke-linejoin:round}
+#map .n{font-size:21px;font-weight:700}#map .s{font-size:19px;font-style:italic}
+#map .t{font:400 72px var(--script);stroke:none}
+#map .r{font-size:17px;font-style:italic;letter-spacing:.14em;stroke:none;fill:#7d4f4d}
+#map .draw{stroke-dasharray:1;transition:stroke-dashoffset 3.2s var(--smooth) .5s}
+#map.wait .draw{stroke-dashoffset:1}
+/* Wedding details: an embossed card whose two doors swing open */
+#folio{--s:min(400px,100vw - 44px);position:relative;width:var(--s);margin:0 0 0 calc(50% - var(--s)/2);perspective:1500px;container-type:inline-size;transition:translate .56s var(--smooth)}
+#folio .inside{position:relative;min-height:calc(var(--s)*1.68);padding:7cqw 4cqw 5cqw;display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:12px;background:url(assets/linen.jpg) 0 0/130px;box-shadow:0 14px 34px #8a786777,0 2px 5px #8a786755}
+#folio dl{flex:1;display:flex;flex-direction:column;justify-content:space-between;gap:14px}
+#folio dt{font:400 max(29px,8.4cqw)/1.15 var(--script)}
+#folio dt::after{content:"";display:block;width:44px;height:1px;margin:5px auto 6px;background:var(--pink-deep)}
+#folio dd{font-size:max(16px,4.7cqw);line-height:1.4}
+#folio .shut{position:relative;padding:3px 14px;border:0;background:none;color:inherit;font:400 15px var(--serif);letter-spacing:.05em;cursor:pointer;text-decoration:underline;text-decoration-color:var(--pink-deep);text-underline-offset:5px}
+#folio .shut::after{content:"";position:absolute;inset:-9px -20px}
+#folio .doors{position:absolute;inset:0;padding:0;border:0;background:none;color:inherit;font:inherit;cursor:pointer;transform-style:preserve-3d;transition:visibility 0s}
+#folio .door{position:absolute;top:0;bottom:0;left:0;width:50%;overflow:hidden;transform-origin:0 50%;box-shadow:0 14px 34px #8a786777,0 2px 5px #8a786755;transition:transform 1.25s var(--smooth),opacity .35s linear}
+#folio .door.r{left:auto;right:0;transform-origin:100% 50%}
+#folio .door::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#8a786700 84%,#8a78671c 97%,#8a786740)}
+#folio .door.r::after{background:linear-gradient(270deg,#fffaf400 98.6%,#fffaf4dd)}
+#folio .face{position:absolute;top:0;bottom:0;left:0;width:var(--s);background:url(assets/art.jpg) 0 0/100% 100%}
+#folio .door.r .face{left:auto;right:0}
+#folio .face .t{position:absolute;inset:27% 0 auto;font:400 17cqw/.98 var(--script)}
+#folio .face .rule{position:absolute;left:calc(50% - 22px);top:72.5%;width:44px;height:1px;background:var(--pink-deep)}
+#folio .face .tap{position:absolute;inset:75% 0 auto}
+#folio img{position:absolute;left:36%;top:49.5%;width:28%;height:auto;filter:drop-shadow(0 6px 8px #6f4a4866);transition:transform .7s var(--smooth),opacity .4s linear}
+#folio .doors:hover img{transform:scale(1.05)}
+#folio .doors:active img{transform:scale(.94);transition-duration:.1s}
+#folio .doors:focus-visible,#folio .shut:focus-visible{outline:2px solid var(--ink);outline-offset:6px}
+#folio.open .doors{visibility:hidden;transition-delay:1.15s;pointer-events:none}
+#folio.open .door{transform:rotateY(-118deg);opacity:0;transition-delay:.18s,.75s}
+#folio.open .door.r{transform:rotateY(118deg)}
+#folio.open img{transform:translateY(46px) scale(.86) rotate(14deg);opacity:0}
+#folio .inside>*{transition:opacity .7s var(--smooth),translate .9s var(--smooth)}
+#folio:not(.open) .inside>*{opacity:0;translate:0 14px}
+#folio.open .inside>*{transition-delay:.55s}
+
+/* Program: a fine ribbon winds down the day, words on one side and a drawing on the other */
+#program h2{font:400 clamp(34px,6vw,52px)/1 var(--serif);letter-spacing:.16em;text-transform:uppercase;padding-left:.16em}
+#program h2 span{display:block;margin-bottom:-.12em;font:400 1.5em/1 var(--script);letter-spacing:0;text-transform:none}
+#program .day{--s:min(560px,100vw - 96px);position:relative;width:var(--s);margin:40px 0 0 calc(50% - var(--s)/2)}
+#program ol{list-style:none;margin:0;padding:0}
+#program li{position:relative;display:grid;grid-template-columns:33% 1fr;column-gap:19%;align-items:center;height:128px;text-align:left}
+#program li:nth-child(even){grid-template-columns:1fr 33%;text-align:right}
+#program li:nth-child(even) svg{order:1;justify-self:start}
+#program li svg{justify-self:end;width:clamp(66px,20vw,88px);fill:none;stroke:var(--ink);stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+#program .f{fill:var(--pink-light)}#program .w{fill:#f1e8df}
+#program li::before{content:"";position:absolute;left:calc(41% - 5px);top:calc(50% - 5px);width:10px;height:10px;border-radius:50%;background:var(--pink-deep);box-shadow:0 0 0 4px #efe6dd}
+#program li:nth-child(even)::before{left:calc(59% - 5px)}
+#program b{display:block;font:400 clamp(33px,8.6vw,42px)/1.05 var(--script);white-space:nowrap}
+#program li span{display:block;margin-top:5px;font-size:clamp(16px,2.4vw,19px);line-height:1.35;text-wrap:balance}
+#flow{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:var(--pink-deep);transition:clip-path 3s var(--smooth)}
+#flow path{vector-effect:non-scaling-stroke;stroke-width:1.6}#flow path:first-child{stroke:var(--pink);stroke-width:1}
+#flow.wait{opacity:1;translate:none;clip-path:inset(0 0 100%)}
+
+/* Reply */
+#rsvp{display:flex;align-items:center;justify-content:center;gap:clamp(16px,3vw,30px);font:400 clamp(44px,7.5vw,72px)/1.1 var(--serif)!important;letter-spacing:.16em}
+#rsvp span{margin-right:-.16em}
+#rsvp::before,#rsvp::after{content:"";width:clamp(34px,9vw,110px);height:2px;background:var(--pink-deep)}
+#reply-band .by{margin-top:14px;font-size:clamp(19px,2.6vw,23px)}
+form{max-width:500px;margin:44px auto 0;display:grid;gap:34px;text-align:left}
+#more,#people,.person{display:grid;gap:34px}
+.person{gap:24px}
+.person+.person{border-top:1px solid #cdbfb2;padding-top:34px}
+.otherbox{margin-top:24px}
+.pick.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips label{min-height:46px;padding:0 16px 0 14px;gap:10px}
+input,textarea{font-weight:400!important}
+form [hidden]{display:none!important}
+label,legend{display:block;font-weight:700;padding:0}
+input:not([type=radio],[type=checkbox]),textarea{display:block;width:100%;min-height:48px;margin-top:4px;padding:8px 2px;font:inherit;color:inherit;border:0;border-bottom:1px solid var(--line);border-radius:0;background:none}
+input:not([type=radio],[type=checkbox]):focus,textarea:focus{outline:0;border-bottom-color:var(--ink);box-shadow:0 2px 0 var(--pink-deep)}
+textarea{resize:vertical}
+.pick{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin-top:12px}
+.pick label{font-weight:400;display:flex;align-items:center;gap:12px;min-height:54px;padding:0 18px;border:1px solid var(--line);border-radius:2px;cursor:pointer}
+.pick label:has(:checked){border-color:var(--ink);background:var(--pink-light)}
+.pick input{width:18px;height:18px;margin:0;accent-color:var(--ink)}
+output{display:block;text-align:center;outline:0}
+output{font-size:17px;line-height:1.6;max-width:22em;margin-inline:auto;text-wrap:balance}
+output strong{display:block;font:400 25px/1.3 var(--serif);letter-spacing:.05em;margin-bottom:8px}
+output strong::before{content:"";display:block;width:44px;height:1px;background:var(--pink-deep);margin:4px auto 20px}
+output .thanks{font:400 clamp(38px,7vw,52px)/1.2 var(--script);letter-spacing:0;overflow-wrap:anywhere}
+output:empty{display:none}
+
+footer{padding-bottom:clamp(230px,44vw,420px)!important}
+footer p{margin-top:10px}
+footer button{font:inherit;color:inherit;background:none;border:0;border-bottom:1px solid var(--ink);min-height:44px;margin-top:26px;cursor:pointer}
+
+@media(max-width:1000px){
+ .bloom::before,.bloom::after{width:38vw}
+ #date{padding-top:37vw}
+}
+@media(max-width:700px){
+ #film{width:calc(100vw - 28px);aspect-ratio:1000/1250}
+ #film video{clip-path:url(#cliptall)}
+ #film .w{display:none}#film .t{display:block}
+ .bloom::before,.bloom::after{width:50vw;background-size:205% auto}
+ #date{padding-top:70vw}
+ #cal div{flex-direction:column;align-items:stretch;max-width:260px;margin-inline:auto}
+ .vines .band{padding-inline:56px}
+ .pick.chips{display:grid;grid-template-columns:1fr 1fr}
+ .chips label{padding:0 6px 0 9px;gap:7px;font-size:16px;white-space:nowrap}
+ .chips input{width:16px;height:16px}
+ .chips label:last-child{grid-column:1/-1}
+ #gift{width:calc(100% + 40px);margin-inline:-20px}
+ #gift p{font-size:7.4vw}
+ .vines h2{font-size:clamp(34px,10.6vw,60px)}
+ #story .tale{margin-top:16px;font-size:17px;line-height:1.6}
+}
+@media(prefers-reduced-motion:no-preference){
+ /* Everything waits a moment after opening, so the 3D card hands over to a card at rest */
+ body:not(.sealed) #card::after{animation:sheen 6s ease-in-out 1.2s infinite}
+ #cue .strand::after{animation:drop 2.2s var(--smooth) infinite}
+ #cue span{animation:nudge 2.2s ease-in-out infinite}
+ .petal,.band>.petal{display:block;animation:fall 13s linear infinite,drift 3.7s ease-in-out infinite alternate;animation-delay:var(--d),calc(var(--d)*.6)}
+ @keyframes sheen{0%{transform:translateX(-75%)}45%,100%{transform:translateX(75%)}}
+ @keyframes drop{0%{transform:none;opacity:0}18%{opacity:1}75%{opacity:1}100%{transform:translateY(42px);opacity:0}}
+ @keyframes nudge{50%{transform:translateY(5px)}}
+ @keyframes fall{from{transform:translateY(0) rotate3d(1,1,.4,0deg)}to{transform:translateY(115svh) rotate3d(1,1,.4,620deg)}}
+ @keyframes drift{from{translate:-24px 0}to{translate:30px 0}}
+ /* Apple's reveal: a short rise and a longer fade, neighbours following 0.15s apart */
+ .wait{opacity:0;translate:0 30px}
+ .in{transition:opacity .9s var(--smooth) var(--late,0s),translate .9s var(--smooth) var(--late,0s),scale 1.1s var(--smooth) var(--late,0s)}
+ #film.wait{translate:-50% 40px;scale:.92}
+ #more:not([hidden]),.otherbox:not([hidden]),.person,#cal[open] div,output>*{animation:arrive .56s var(--smooth) both}
+ @keyframes arrive{from{opacity:0;transform:translateY(-10px)}}
+}
+@media(prefers-reduced-motion:no-preference){@supports(animation-timeline:view()){
+ main>.strand,.vines .strand{animation:thread steps(var(--n)) both;animation-timeline:view();animation-range:entry 20% cover 45%}
+ @keyframes thread{from{clip-path:inset(0 0 100%)}to{clip-path:inset(0)}}
+}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+</style>
+<script src="assets/relief.js"></script>
+<script src="assets/card-wedding.js"></script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+</head>
+<body>
+
+<div id="stage" hidden role="dialog" aria-modal="true" aria-label="Sealed wedding invitation">
+ <button id="open" type="button">Open the invitation</button>
+</div>
+
+<main>
+<section id="top">
+ <div id="card"><img id="invite" src="assets/invitation-wedding.jpg" width="941" height="1672" alt=""></div>
+ <a id="cue" href="#date"><span>Scroll down</span><i class="strand"></i></a>
+ <i class="petal" style="--c:var(--pink);left:3%;--d:-1s;scale:1"></i>
+ <i class="petal" style="--c:var(--pink-light);left:11%;--d:-8s;scale:0.7"></i>
+ <i class="petal" style="--c:var(--pink-deep);left:20%;--d:-4.5s;scale:0.9"></i>
+ <i class="petal" style="--c:var(--pink);left:30%;--d:-11.5s;scale:0.65"></i>
+ <i class="petal" style="--c:var(--pink-light);left:38%;--d:-6s;scale:0.75"></i>
+ <i class="petal" style="--c:var(--pink);left:63%;--d:-9.4s;scale:0.7"></i>
+ <i class="petal" style="--c:var(--pink-light);left:72%;--d:-3.4s;scale:0.85"></i>
+ <i class="petal" style="--c:var(--pink-deep);left:80%;--d:-12s;scale:0.65"></i>
+ <i class="petal" style="--c:var(--pink);left:88%;--d:-6.8s;scale:1.05"></i>
+ <i class="petal" style="--c:var(--pink-light);left:95%;--d:-0.4s;scale:0.8"></i>
+ <div class="sr">
+  <p lang="ar" dir="rtl">بسم الله الرحمن الرحيم</p>
+  <p>Dr. Suhail Chughtai &amp; Mrs Zibaish Suhail warmly invite you to their daughter's Wedding</p>
+  <h1>Nida Suhail and Aamaan Sherazi</h1>
+  <p>Aamaan is the son of Mr Azmat Sherazi and Dr Reena Shah.</p>
+  <p>Saturday July 24th 2027 at 2 pm, North Mymms Park, Hatfield, AL9 7TH. No boxed gifts.</p>
+ </div>
+</section>
+
+<section id="date" class="band bloom">
+ <h2>Until we celebrate</h2>
+ <dl id="count">
+  <div><dt>days</dt><dd></dd></div><div><dt>hours</dt><dd></dd></div><div><dt>minutes</dt><dd></dd></div><div><dt>seconds</dt><dd></dd></div>
+ </dl>
+ <p class="date">Saturday July 24th 2027 <strong>at 2 pm</strong></p>
+ <details id="cal">
+  <summary class="btn">Add to calendar</summary>
+  <div>
+   <a class="btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Nida+and+Aamaan%27s+wedding&amp;dates=20270724T130000Z%2F20270724T213000Z&amp;ctz=Europe%2FLondon&amp;location=North+Mymms+Park%2C+Hatfield%2C+AL9+7TH" target="_blank" rel="noopener">Google Calendar</a>
+   <a class="btn" href="assets/nida-and-aamaan-wedding.ics">Apple Calendar</a>
+   <a class="btn" href="assets/nida-and-aamaan-wedding.ics" download>Outlook and others</a>
+  </div>
+ </details>
+</section>
+
+<i class="strand"></i>
+<div class="vines">
+<section id="program" class="band">
+ <h2><span>The</span> Program</h2>
+ <div class="day"><svg id="flow" viewBox="0 0 100 600" preserveAspectRatio="none" aria-hidden="true"><path d="M50 0C50 25 44 25 44 50C44 100 56 100 56 150C56 200 44 200 44 250C44 300 56 300 56 350C56 400 44 400 44 450C44 500 56 500 56 550C56 575 50 575 50 600"/><path d="M50 0C50 25 41 25 41 50C41 100 59 100 59 150C59 200 41 200 41 250C41 300 59 300 59 350C59 400 41 400 41 450C41 500 59 500 59 550C59 575 50 575 50 600"/></svg><ol>
+  <li><svg viewBox="0 0 64 64" aria-hidden="true"><path class="f" d="M13 30H33L31 52H15Z"/><path d="M11 20H35L31 52H15ZM20 52L27 10L34 7"/><circle class="f" cx="35" cy="20" r="6"/><path d="M35 14V26M29 20H41"/><path class="f" d="M41.500 38H56.500L55 52H43Z"/><path d="M40.500 30H57.500L55 52H43ZM50 46L53 23M9 57H59"/></svg><p><b>2 pm</b><span>Guest arrival &amp; welcome drinks</span></p></li>
+  <li><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="24" cy="40" r="15"/><circle cx="24" cy="40" r="11.5"/><circle cx="42" cy="42" r="13"/><circle cx="42" cy="42" r="9.8"/><path class="f" d="M17 15H31L35 20L24 29L13 20Z"/><path d="M13 20H35M20 20L24 29L28 20L24 15L20 20M24 9V5M12 11L9 8M36 11L39 8"/></svg><p><b>2:30 pm</b><span>Nikkah ceremony</span></p></li>
+  <li><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M25 46V16L49 10V40M25 23L49 17"/><ellipse class="f" cx="19" cy="47" rx="6.5" ry="5" transform="rotate(-18 19 47)"/><ellipse class="f" cx="43" cy="41" rx="6.5" ry="5" transform="rotate(-18 43 41)"/><path class="f" d="M12 27C6 22 9 17 12 21C15 17 18 22 12 27Z"/><path d="M55 50V57M51.500 53.500H58.500"/></svg><p><b>4 pm</b><span>Live music &amp; canapés</span></p></li>
+  <li><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M14 58V30Q14 8 32 8T50 30V58M19 58V31Q19 13 32 13T45 31V58M9 58H55"/><path class="f" d="M32 46C22 38 27 30 32 36C37 30 42 38 32 46Z"/><g class="f"><circle cx="15" cy="23" r="4.500"/><circle cx="21" cy="13.500" r="5"/><circle cx="32" cy="9" r="5.500"/><circle cx="43" cy="13.500" r="5"/><circle cx="49" cy="23" r="4.500"/></g><path d="M12 31Q7 32 7 37Q12 37 12 31M52 31Q57 32 57 37Q52 37 52 31"/></svg><p><b>6 pm</b><span>Bride &amp; groom walima entrance</span></p></li>
+  <li><svg viewBox="0 0 64 64" aria-hidden="true"><path class="f" d="M12 42Q12 21 32 21T52 42Z"/><circle cx="32" cy="17.500" r="3.500"/><path d="M7 42H57M12 47H52M19 37Q20 29 28 27M25 11Q22 8 25 5M32 10Q29 7 32 4M39 11Q36 8 39 5"/></svg><p><b>7 pm</b><span>Dinner</span></p></li>
+  <li><svg viewBox="0 0 64 64" aria-hidden="true"><path class="f" d="M10 44V36Q10 33 14 32L19 31Q23 20 33 20Q44 20 47 31Q55 32 55 38V44Z"/><path d="M19 31H47M33 20V44M37 35H41"/><circle class="w" cx="20" cy="45" r="6"/><circle class="w" cx="45" cy="45" r="6"/><circle cx="20" cy="45" r="2"/><circle cx="45" cy="45" r="2"/><path class="f" d="M52 18C46 13 49 8 52 12C55 8 58 13 52 18Z"/><path d="M10 42Q6 43 4 47M10 44Q7 47 7 51M4 47h-2M7 51h-2"/></svg><p><b>10:30 pm</b><span>Ruksati</span></p></li>
+ </ol></div>
+</section>
+
+<i class="strand"></i>
+
+<section id="venue" class="band">
+ <h2>North Mymms Park</h2>
+ <address>Hatfield, AL9 7TH</address>
+ <figure id="film">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+   <path id="wide" fill="none" d="M500 4C486 44 452 62 400 70C330 80 285 88 268 128C190 122 128 140 112 196C52 200 12 224 12 288V572C12 596 26 608 50 608H950C974 608 988 596 988 572V288C988 224 948 200 888 196C872 140 810 122 732 128C715 88 670 80 600 70C548 62 514 44 500 4Z"/><path id="tall" fill="none" d="M500 6C476 72 430 100 370 112C290 126 236 140 216 196C140 194 84 226 72 296C34 306 12 334 12 384V1190C12 1222 30 1238 62 1238H938C970 1238 988 1222 988 1190V384C988 334 966 306 928 296C916 226 860 194 784 196C764 140 710 126 630 112C570 100 524 72 500 6Z"/>
+   <clipPath id="clipwide" clipPathUnits="objectBoundingBox"><path transform="scale(.001 0.00161290)" d="M500 4C486 44 452 62 400 70C330 80 285 88 268 128C190 122 128 140 112 196C52 200 12 224 12 288V572C12 596 26 608 50 608H950C974 608 988 596 988 572V288C988 224 948 200 888 196C872 140 810 122 732 128C715 88 670 80 600 70C548 62 514 44 500 4Z"/></clipPath>
+   <clipPath id="cliptall" clipPathUnits="objectBoundingBox"><path transform="scale(.001 0.00080000)" d="M500 6C476 72 430 100 370 112C290 126 236 140 216 196C140 194 84 226 72 296C34 306 12 334 12 384V1190C12 1222 30 1238 62 1238H938C970 1238 988 1222 988 1190V384C988 334 966 306 928 296C916 226 860 194 784 196C764 140 710 126 630 112C570 100 524 72 500 6Z"/></clipPath>
+  </defs></svg>
+  <video muted loop playsinline preload="none" poster="assets/venue.jpg" aria-label="North Mymms Park from the air, then the walk through the gates to the house">
+   <source src="assets/venue-small.mp4" type="video/mp4" media="(max-width:900px)">
+   <source src="assets/venue.mp4" type="video/mp4">
+  </video>
+  <svg class="w" viewBox="0 0 1000 620" aria-hidden="true"><use class="lo" href="#wide" stroke="#8a7664" stroke-opacity=".5" stroke-width="20"/><use class="hi" href="#wide" stroke="#fffaf4" stroke-width="20"/><use href="#wide" stroke="#ece3da" stroke-width="18"/><use class="lo" href="#wide" stroke="#a08e7e" stroke-width="8.4" stroke-dasharray="0 15" stroke-linecap="round"/><use href="#wide" stroke="#fffaf4" stroke-width="7.6" stroke-dasharray="0 15" stroke-linecap="round"/></svg>
+  <svg class="t" viewBox="0 0 1000 1250" aria-hidden="true"><use class="lo" href="#tall" stroke="#8a7664" stroke-opacity=".5" stroke-width="20"/><use class="hi" href="#tall" stroke="#fffaf4" stroke-width="20"/><use href="#tall" stroke="#ece3da" stroke-width="18"/><use class="lo" href="#tall" stroke="#a08e7e" stroke-width="8.4" stroke-dasharray="0 15" stroke-linecap="round"/><use href="#tall" stroke="#fffaf4" stroke-width="7.6" stroke-dasharray="0 15" stroke-linecap="round"/></svg>
+  <button id="pause" type="button" aria-label="Pause the video"><svg viewBox="0 0 20 20" aria-hidden="true"><path class="p" d="M6 4V16M14 4V16"/><path class="g" d="M6 3.5L16 10L6 16.5Z"/></svg></button>
+ </figure>
+ <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=North+Mymms+Park+Hatfield+AL9+7TH" target="_blank" rel="noopener">Get directions</a>
+</section>
+
+<i class="strand"></i>
+
+<section id="story" class="band page">
+ <details>
+  <summary><h2>Our Story</h2><span class="tap"></span></summary>
+  <p class="tale">For two years we shared the same school bus, never knowing what Allah had already written for us. We met in 2020 at St George's, University of London, and became good friends. Our paths stayed entwined, leading us both home to Essex and to the same medical school. There, in our second year, Allah allowed our hearts to meet, and the rest is history.</p>
+  <figure id="map">
+   <svg viewBox="0 0 600 926" role="img" aria-label="Map of us: St George's, University of London, where we met. Anglia Ruskin University, our medical school in Essex. North Mymms Park, our wedding.">
+    <defs><path id="mf" d="M300 6C286 58 258 78 222 86C174 97 142 108 130 148C84 146 50 170 43 220C20 228 8 248 8 284V884C8 908 19 918 38 918H562C581 918 592 908 592 884V284C592 248 580 228 557 220C550 170 516 146 470 148C458 108 426 97 378 86C342 78 314 58 300 6Z"/><clipPath id="mc"><use href="#mf"/></clipPath>
+     <radialGradient id="mp" cx=".5" cy=".4" r=".75"><stop stop-color="#fbf6f0"/><stop offset="1" stop-color="#f1e8df"/></radialGradient>
+     <mask id="mm" maskUnits="userSpaceOnUse" x="0" y="0" width="600" height="926"><path class="draw" pathLength="1" d="M218 800C330 750 392 690 356 618S246 540 292 466S376 398 436 394C410 318 336 288 294 316S230 346 172 352" fill="none" stroke="#fff" stroke-width="26"/></mask></defs>
+    <use href="#mf" fill="url(#mp)"/>
+    <g clip-path="url(#mc)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+     <g stroke="#d9cbbf" stroke-width="1.6"><path d="M62 300v-9M54 292L62 278L70 292ZM56 284L62 270L68 284"/><path d="M84 312v-7.2M77.6 305.6L84 294.4L90.4 305.6ZM79.2 299.2L84 288.0L88.8 299.2"/><path d="M40 392v-9.9M31.2 383.2L40 367.8L48.8 383.2ZM33.4 374.4L40 359.0L46.6 374.4"/><path d="M118 300v-6.3M112.4 294.4L118 284.6L123.6 294.4ZM113.8 288.8L118 279.0L122.2 288.8"/><path d="M238 430v-12"/><circle cx="238" cy="411.0" r="8.0"/><path d="M260 446v-8.1M252.8 438.8L260 426.2L267.2 438.8ZM254.6 431.6L260 419.0L265.4 431.6"/><path d="M520 330v-9M512 322L520 308L528 322ZM514 314L520 300L526 314"/><path d="M546 344v-7.2M539.6 337.6L546 326.4L552.4 337.6ZM541.2 331.2L546 320.0L550.8 331.2"/><path d="M560 470v-9.600000000000001"/><circle cx="560" cy="454.8" r="6.4"/><path d="M36.0 556v-8.8L44 539.2L52.0 547.2V556ZM41.6 556v-5.6000000000000005h4.800000000000001v5.6000000000000005"/><path d="M510 610v-11L520 589L530 599V610ZM517 610v-7h6v7"/><path d="M538.0 620v-8.8L546 603.2L554.0 611.2V620ZM543.6 620v-5.6000000000000005h4.800000000000001v5.6000000000000005"/><path d="M60 850v-11L70 829L80 839V850ZM67 850v-7h6v7"/><path d="M90.0 862v-8.8L98 845.2L106.0 853.2V862ZM95.6 862v-5.6000000000000005h4.800000000000001v5.6000000000000005"/><path d="M40 862v-9M32 854L40 840L48 854ZM34 846L40 832L46 846"/><path d="M321.0 850v-9.9L330 831.1L339.0 840.1V850ZM327.3 850v-6.3h5.4v6.3"/><path d="M358 862v-12"/><circle cx="358" cy="843.0" r="8.0"/><path d="M526 790v-11L536 769L546 779V790ZM533 790v-7h6v7"/><path d="M512 800v-8.1M504.8 792.8L512 780.2L519.2 792.8ZM506.6 785.6L512 773.0L517.4 785.6"/><path d="M560 812v-9M552 804L560 790L568 804ZM554 796L560 782L566 796"/><path d="M560 306.3C547.4 298.2 553.7 289.2 560 296.4C566.3 289.2 572.6 298.2 560 306.3Z"/><path d="M36 475.6C24.799999999999997 468.4 30.4 460.4 36 466.8C41.6 460.4 47.2 468.4 36 475.6Z"/><path d="M250 886.3C237.4 878.2 243.7 869.2 250 876.4C256.3 869.2 262.6 878.2 250 886.3Z"/><path d="M390 885.6C378.8 878.4 384.4 870.4 390 876.8C395.6 870.4 401.2 878.4 390 885.6Z"/><path d="M140 870v-10.8"/><circle cx="140" cy="852.9" r="7.2"/></g>
+     <g stroke="#b9a797" stroke-opacity=".5" stroke-width="9" transform="translate(1.6 2.2)"><path d="M-10 470C70 456 110 500 160 596S250 760 230 940"/><path d="M160 596C240 560 330 600 430 572S560 520 612 540"/><path d="M165 330C200 420 150 500 160 596"/><path d="M430 572C410 470 470 430 440 350S520 240 612 250"/><path d="M165 330C260 300 340 380 440 350"/><path d="M215 800C320 770 400 800 470 860S560 900 612 880"/><path d="M430 572C440 660 420 740 470 860"/><path d="M-10 790C70 770 130 800 215 800"/><path d="M-10 330C50 350 100 330 165 330"/><path d="M300 548C290 470 320 420 300 330"/></g><g stroke="#fff" stroke-width="9" transform="translate(-1 -1.3)"><path d="M-10 470C70 456 110 500 160 596S250 760 230 940"/><path d="M160 596C240 560 330 600 430 572S560 520 612 540"/><path d="M165 330C200 420 150 500 160 596"/><path d="M430 572C410 470 470 430 440 350S520 240 612 250"/><path d="M165 330C260 300 340 380 440 350"/><path d="M215 800C320 770 400 800 470 860S560 900 612 880"/><path d="M430 572C440 660 420 740 470 860"/><path d="M-10 790C70 770 130 800 215 800"/><path d="M-10 330C50 350 100 330 165 330"/><path d="M300 548C290 470 320 420 300 330"/></g><g stroke="#ece2d8" stroke-width="8"><path d="M-10 470C70 456 110 500 160 596S250 760 230 940"/><path d="M160 596C240 560 330 600 430 572S560 520 612 540"/><path d="M165 330C200 420 150 500 160 596"/><path d="M430 572C410 470 470 430 440 350S520 240 612 250"/><path d="M165 330C260 300 340 380 440 350"/><path d="M215 800C320 770 400 800 470 860S560 900 612 880"/><path d="M430 572C440 660 420 740 470 860"/><path d="M-10 790C70 770 130 800 215 800"/><path d="M-10 330C50 350 100 330 165 330"/><path d="M300 548C290 470 320 420 300 330"/></g>
+     <path d="M-10 668C60 690 96 640 150 646C214 653 214 716 276 712C338 708 330 642 392 640C452 638 452 694 506 694C548 694 570 668 612 664" stroke="#b98a87" stroke-opacity=".45" stroke-width="44" transform="translate(1.5 3)"/><path d="M-10 668C60 690 96 640 150 646C214 653 214 716 276 712C338 708 330 642 392 640C452 638 452 694 506 694C548 694 570 668 612 664" stroke="#fff" stroke-width="44" transform="translate(-1 -2)"/><path d="M-10 668C60 690 96 640 150 646C214 653 214 716 276 712C338 708 330 642 392 640C452 638 452 694 506 694C548 694 570 668 612 664" stroke="#e6bfbb" stroke-width="42"/>
+     <g stroke="#f7e4e1" stroke-width="2"><path d="M262 708q5 -5 10 0t10 0t10 0"/><path d="M318 694q5 -5 10 0t10 0t10 0"/><path d="M560 676q5 -5 10 0t10 0t10 0"/></g>
+     <g stroke="#c9a5a1" stroke-width="1.8" fill="#fbf6f0"><g transform="translate(146 560) scale(1.35)"><path d="M-32 14V-20Q-32 -26 -26 -26H26Q32 -26 32 -20V14ZM-32 -6H32M-26 -20h10v9h-10zM-11 -20h10v9h-10zM4 -20h10v9h-10zM19 -20h8v9h-8zM-26 0h10v8h-10zM-11 0h10v8h-10zM4 0h10v8h-10z"/><circle cx="-18" cy="15" r="5"/><circle cx="18" cy="15" r="5"/></g><g transform="translate(520 690)"><path d="M-52 10H52M-26 10V-30H-12V10M12 10V-30H26V10M-26 -30L-19 -44L-12 -30M12 -30L19 -44L26 -30M-12 -20H12M-12 -14H12M-52 8Q-34 0 -26 -22M52 8Q34 0 26 -22M-22 10V0Q-19 -5 -16 0V10M16 10V0Q19 -5 22 0V10"/></g><g transform="translate(536 560)"><path d="M-26 8V-14H26V8ZM-16 -14C-20 -32 -6 -36 0 -46C6 -36 20 -32 16 -14M0 -46V-52M-36 8V-34L-32 -42L-28 -34V8M28 8V-34L32 -42L36 -34V8M-5 8V-2Q0 -9 5 -2V8M-19 0v-5q3 -4 6 0v5M13 0v-5q3 -4 6 0v5"/><path d="M3 -60A5 5 0 1 0 3 -52A4 4 0 1 1 3 -60Z"/></g><g transform="translate(226 642) scale(1.15)"><path d="M-7 10V-38H7V10M-9 -38H9V-54H-9ZM-9 -54L0 -72L9 -54"/><circle cx="0" cy="-46" r="5"/><path d="M0 -49V-46H3"/></g></g>
+    </g>
+    <path id="mr" d="M-10 668C60 690 96 640 150 646C214 653 214 716 276 712C338 708 330 642 392 640C452 638 452 694 506 694C548 694 570 668 612 664" fill="none"/><text class="r" dy="6"><textPath href="#mr" startOffset="8%">River Thames</textPath></text>
+    <g mask="url(#mm)" fill="none" stroke-linecap="round" stroke-dasharray="0 10.5"><path d="M218 800C330 750 392 690 356 618S246 540 292 466S376 398 436 394C410 318 336 288 294 316S230 346 172 352" stroke="#a9706e" stroke-width="8.6" transform="translate(.8 1.3)"/><path d="M218 800C330 750 392 690 356 618S246 540 292 466S376 398 436 394C410 318 336 288 294 316S230 346 172 352" stroke="#d9a5a2" stroke-width="7.8"/><path d="M218 800C330 750 392 690 356 618S246 540 292 466S376 398 436 394C410 318 336 288 294 316S230 346 172 352" stroke="#fff" stroke-opacity=".85" stroke-width="2.8" transform="translate(-1.3 -1.5)"/></g>
+    <g class="pins"><g transform="translate(172 354) scale(1.2)"><path d="M-76 2V-46L-72 -76H-54L-30 -72L0 -60L30 -72L54 -76H72L76 -46V2Z" fill="#a08c7a" fill-opacity=".38" stroke="#a08c7a" stroke-opacity=".38" stroke-width="15" stroke-linejoin="round" transform="translate(2 3)"/><path d="M-76 2V-46L-72 -76H-54L-30 -72L0 -60L30 -72L54 -76H72L76 -46V2Z" fill="#fffaf4" stroke="#fffaf4" stroke-width="15" stroke-linejoin="round"/><g fill="none" stroke="#2a2320" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M-23 0V-36H23V0Z" fill="#e9c4c0"/><path d="M-26 -36H26M-7 0V-16Q0 -24 7 -16V0M-18 -28h7v12h-7zM11 -28h7v12h-7zM-10 -36V-58H-4V-36M4 -36V-58H10V-36M-12 -58H-2M2 -58H12"/><path d="M-70 0V-44L-65 -44L-65 -51L-59 -51L-52 -62L-45 -51L-39 -51L-39 -44L-34 -44V0Z" fill="#e9c4c0"/><path d="M-60 -34h16v11h-16ZM-52 -34v11M-60 -15h16v9h-16ZM-52 -15v9"/><path d="M-34 0V-52H-23V0M-35 -52H-22C-22 -62 -28.5 -62 -28.5 -71C-28.5 -62 -35 -62 -35 -52" fill="#fffaf4"/><path d="M-70 -46V-74h5V-53M-62 -57V-78h5V-58M-71 -74h7M-63 -78h7"/><path d="M70 0V-44L65 -44L65 -51L59 -51L52 -62L45 -51L39 -51L39 -44L34 -44V0Z" fill="#e9c4c0"/><path d="M60 -34h-16v11h16ZM52 -34v11M60 -15h-16v9h16ZM52 -15v9"/><path d="M34 0V-52H23V0M35 -52H22C22 -62 28.5 -62 28.5 -71C28.5 -62 35 -62 35 -52" fill="#fffaf4"/><path d="M70 -46V-74h-5V-53M62 -57V-78h-5V-58M71 -74h-7M63 -78h-7"/><path d="M-78 0H78"/></g></g><g transform="translate(436 390) scale(1.2)"><path d="M0 14C-46 -14 -34 -58 -8 -48L0 -40L8 -48C34 -58 44 -18 30 -2L36 6L28 32L14 36L0 30Z" fill="#a08c7a" fill-opacity=".38" stroke="#a08c7a" stroke-opacity=".38" stroke-width="15" stroke-linejoin="round" transform="translate(2 3)"/><path d="M0 14C-46 -14 -34 -58 -8 -48L0 -40L8 -48C34 -58 44 -18 30 -2L36 6L28 32L14 36L0 30Z" fill="#fffaf4" stroke="#fffaf4" stroke-width="15" stroke-linejoin="round"/><g fill="none" stroke="#2a2320" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M0 12C-44 -14 -32 -56 -8 -46C-3 -44 0 -38 0 -34C0 -38 3 -44 8 -46C32 -56 44 -14 0 12Z" fill="#e9c4c0"/><path d="M0 12V20Q0 32 14 32Q28 32 28 18V12"/><circle cx="28" cy="5" r="7" fill="#fffaf4"/><circle cx="28" cy="5" r="2.4"/><path d="M-20 -22H-11L-6 -33L1 -11L6 -22H19"/></g></g><g transform="translate(218 798) scale(1.2)"><path d="M-46 -26L0 -48L46 -26L40 18H30L0 16L-26 8L-27 -14Z" fill="#a08c7a" fill-opacity=".38" stroke="#a08c7a" stroke-opacity=".38" stroke-width="15" stroke-linejoin="round" transform="translate(2 3)"/><path d="M-46 -26L0 -48L46 -26L40 18H30L0 16L-26 8L-27 -14Z" fill="#fffaf4" stroke="#fffaf4" stroke-width="15" stroke-linejoin="round"/><g fill="none" stroke="#2a2320" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M-44 -26L0 -46L44 -26L0 -6Z" fill="#e9c4c0"/><path d="M-25 -17V6Q0 20 25 6V-17" fill="#fffaf4"/><path d="M0 -26L36 -20V4M36 4l-4 12h8ZM-44 -26L0 -6L44 -26"/></g></g></g>
+    <g text-anchor="middle"><text x="172" y="392" class="n">North Mymms Park</text><text x="172" y="415" class="s">our wedding</text><text x="436" y="456" class="n">Anglia Ruskin</text><text x="436" y="480" class="n">University</text><text x="436" y="503" class="s">medical school, Essex</text><text x="218" y="848" class="n">St George's,</text><text x="218" y="872" class="n">University of London</text><text x="218" y="895" class="s">where we met</text><text x="300" y="220" class="s">London, Hertfordshire and Essex</text><text x="300" y="168" class="t">Map of Us</text></g>
+    <g fill="none" stroke-linejoin="round"><use class="lo" href="#mf" stroke="#8a7664" stroke-opacity=".5" stroke-width="14"/><use class="hi" href="#mf" stroke="#fffaf4" stroke-width="14"/><use href="#mf" stroke="#ece3da" stroke-width="13"/><use class="lo" href="#mf" stroke="#a08e7e" stroke-width="6.4" stroke-dasharray="0 11" stroke-linecap="round"/><use href="#mf" stroke="#fffaf4" stroke-width="5.8" stroke-dasharray="0 11" stroke-linecap="round"/></g>
+   </svg>
+  </figure>
+ </details>
+</section>
+
+<i class="strand"></i>
+
+<section id="details" class="band page">
+ <h2 class="sr">Wedding details</h2>
+ <div id="folio">
+  <div class="inside" inert>
+   <dl>
+    <div><dt>Date</dt><dd>Saturday July 24th 2027</dd></div>
+    <div><dt>Time</dt><dd>2 pm</dd></div>
+    <div><dt>Venue</dt><dd>North Mymms Park<br>Hatfield, AL9 7TH</dd></div>
+    <div><dt>Reply by</dt><dd>April 30th 2027</dd></div>
+    <div><dt>Dress code</dt><dd>Gentlemen: formal or black tie<br>Ladies: formal Pakistani attire</dd></div>
+    <div><dt>Parking</dt><dd>Free on-site parking</dd></div>
+   </dl>
+   <button class="shut" type="button">Tap to close</button>
+  </div>
+  <button class="doors" type="button" aria-label="Open the wedding details" aria-expanded="false"><span class="door l"><span class="face"><span class="t">Wedding<br>Details</span><span class="rule"></span><span class="tap">Tap to open</span></span></span><span class="door r"><span class="face"><span class="t">Wedding<br>Details</span><span class="rule"></span><span class="tap">Tap to open</span></span></span><img src="assets/seal-pink.png" alt="" width="303" height="297"></button>
+ </div>
+</section>
+
+<i class="strand"></i>
+
+<section id="reply-band" class="band">
+ <h2 id="rsvp"><span>RSVP</span></h2>
+ <p class="by">Please reply by April 30th 2027</p>
+  <form id="reply" data-invite="Wedding" data-endpoint="https://script.google.com/macros/s/AKfycbx8JRZXZgKCtRUAUieaXFrJvNUUR7k8jOFmnMl1iNwTwnbgeVbA7VowaVjf89sTjEyFVA/exec">
+  <label>Your full name<input id="name" name="Name" autocomplete="name" required></label>
+  <fieldset><legend>Can you attend?</legend><div class="pick">
+   <label><input type="radio" name="Attending" value="Yes" required>Yes, with pleasure</label>
+   <label><input type="radio" name="Attending" value="No">Sadly, no</label></div></fieldset>
+  <fieldset id="more" hidden disabled>
+  <label>Number of guests, including you<input id="guests" name="Guests" type="number" min="1" max="10" value="1" inputmode="numeric" required></label>
+  <div id="people"></div>
+  </fieldset>
+  <label>A message for us, if you like<textarea id="note" name="Message" rows="3"></textarea></label>
+  <button class="btn main"><svg viewBox="0 0 22 20" aria-hidden="true"><path d="M2 11L8 17L20 3"/></svg><span>Send my RSVP</span></button>
+  <label class="sr" aria-hidden="true">Leave this empty<input id="website" name="website" tabindex="-1" autocomplete="off"></label>
+  <output tabindex="-1"></output>
+ </form>
+</section>
+<i class="strand"></i>
+</div>
+</main>
+
+<footer class="band bloom low">
+ <i class="petal" style="--c:var(--pink);left:8%;--d:-2s;scale:0.9"></i>
+ <i class="petal" style="--c:var(--pink-light);left:24%;--d:-9s;scale:0.7"></i>
+ <i class="petal" style="--c:var(--pink-deep);left:41%;--d:-5.5s;scale:0.8"></i>
+ <i class="petal" style="--c:var(--pink);left:60%;--d:-11s;scale:0.7"></i>
+ <i class="petal" style="--c:var(--pink-light);left:77%;--d:-0.8s;scale:1"></i>
+ <i class="petal" style="--c:var(--pink);left:91%;--d:-7s;scale:0.8"></i>
+ <h2>Nida &amp; Aamaan</h2>
+ <p>We look forward to celebrating with you</p>
+ <div id="gift">
+  <svg viewBox="0 66 560 280" aria-hidden="true">
+   <defs><path id="frame" d="M280 78C262 100 236 104 206 104H112C110 128 92 142 66 144C68 168 58 182 40 190C58 198 68 212 66 236C92 238 110 252 112 276H206C236 276 262 280 280 300C298 280 324 276 354 276H448C450 252 468 238 494 236C492 212 502 198 520 190C502 182 492 168 494 144C468 142 450 128 448 104H354C324 104 298 100 280 78Z"/>
+    <clipPath id="sprigcut"><rect x="8" y="4" width="136" height="196"/></clipPath><clipPath id="flowercut"><circle cx="85" cy="238" r="37"/></clipPath>
+    <radialGradient id="sf" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(280 292) scale(142 48)"><stop offset=".72" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    <mask id="sprigfade" maskUnits="userSpaceOnUse" x="100" y="200" width="360" height="180"><rect x="100" y="200" width="360" height="180" fill="url(#sf)"/></mask></defs>
+   <g fill="none" stroke-linejoin="round">
+    <use class="lo" href="#frame" stroke="#a08c7a" stroke-opacity=".45" stroke-width="9"/>
+    <use class="hi" href="#frame" stroke="#fffaf4" stroke-width="9"/>
+    <use href="#frame" stroke="#ece3da" stroke-width="8"/>
+    <g transform="translate(280 190) scale(.945 .895) translate(-280 -190)" stroke-linecap="round"><use href="#frame" stroke="#a89686" stroke-width="5.4" stroke-dasharray="0 9.5" class="lo"/><use href="#frame" stroke="#fffaf4" stroke-width="4.8" stroke-dasharray="0 9.5"/></g>
+   </g>
+   <g mask="url(#sprigfade)">
+    <image id="sprig" href="assets/vine-left.jpg" width="150" height="440" clip-path="url(#sprigcut)" transform="translate(292 338) rotate(-82) scale(.62)"/>
+    <image href="assets/vine-left.jpg" width="150" height="440" clip-path="url(#sprigcut)" transform="translate(268 338) scale(-1 1) rotate(-82) scale(.62)"/>
+   </g>
+   <image href="assets/vine-left.jpg" width="150" height="440" clip-path="url(#flowercut)" transform="translate(203.5 83) scale(.9)" mask="none"/>
+  </svg>
+  <p>No Boxed Gifts</p>
+ </div>
+ <button id="again" type="button">Seal the envelope again</button>
+</footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const day=new Date('2027-07-24T14:00:00+01:00'), cells=document.querySelectorAll('#count dd');
+const tick=()=>{
+  const s=Math.max(0,Math.floor((day-Date.now())/1000));
+  [Math.floor(s/86400),Math.floor(s/3600)%24,Math.floor(s/60)%60,s%60].forEach((v,i)=>cells[i].textContent=i?String(v).padStart(2,'0'):v);
+};
+tick(); setInterval(tick,1000);
+
+// Venue film: silent, plays only while on screen, and stays paused if the guest pauses it or prefers less motion
+const film=$('#film video'), pause=$('#pause');
+let wanted=!matchMedia('(prefers-reduced-motion:reduce)').matches;
+film.muted=true;
+const mark=()=>{pause.classList.toggle('off',film.paused); pause.setAttribute('aria-label',film.paused?'Play the video':'Pause the video');};
+film.onplay=film.onpause=mark; mark();
+let onScreen=false;
+const roll=()=>{if(wanted&&onScreen)film.play().catch(()=>{}); else film.pause();};
+new IntersectionObserver(([e])=>{onScreen=e.isIntersecting; roll();},{threshold:.15}).observe(film);
+pause.onclick=()=>{wanted=film.paused; roll();};
+
+// Eases a value toward its target at the same speed on 60Hz and 120Hz screens
+const damp=(from,to,rate,dt)=>to+(from-to)*Math.exp(-rate*dt);
+
+// The invitation sways slowly and leans toward the mouse. The sway fades in, so it starts from perfect stillness.
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){
+  const card=$('#card'); let mx=0,my=0,x=0,y=0,age=0,last=0,seen=true,busy=false;
+  addEventListener('pointermove',e=>{if(e.pointerType==='mouse'){mx=e.clientX/innerWidth*2-1; my=e.clientY/innerHeight*2-1;}});
+  const step=now=>{
+    if(!seen){busy=false;return;}
+    const dt=Math.min(.05,(now-last)/1000); last=now;
+    if(document.body.classList.contains('sealed')){age=x=y=0; card.style.transform='';}
+    else{
+      age+=dt; const a=Math.max(0,age-.8), swell=1-(1+1.6*a)*Math.exp(-1.6*a);
+      x=damp(x,mx*4*swell,4,dt); y=damp(y,-my*3*swell,4,dt);
+      card.style.transform=`rotateX(${y+Math.sin(a*.5)*1.1*swell}deg) rotateY(${x+Math.sin(a*.63)*3.2*swell}deg)`;
+    }
+    requestAnimationFrame(step);
+  };
+  new IntersectionObserver(([e])=>{seen=e.isIntersecting; if(seen&&!busy){busy=true; last=performance.now(); requestAnimationFrame(step);}}).observe($('#top'));
+
+  const items=document.querySelectorAll('#date h2,#count>div,.date,#cal,#venue h2,#venue address,#film,#gift,.page summary,#map,#folio,#reply-band h2,#program h2,#flow,#program li,.by,#reply>*:not(#more,output),footer h2,footer p,footer button');
+  const show=new IntersectionObserver(es=>es.filter(e=>e.isIntersecting).forEach((e,i)=>{
+    const el=e.target; show.unobserve(el); el.style.setProperty('--late',Math.min(i,5)*.15+'s'); el.classList.add('in'); el.classList.remove('wait');
+    setTimeout(()=>{el.classList.remove('in'); el.style.removeProperty('--late');},2100);   // hands the element back to its own transitions
+  }),{rootMargin:'0px 0px -8% 0px'});
+  items.forEach(el=>{el.classList.add('wait'); show.observe(el);});
+}
+
+// Warm light under the embossing: a glow that brightens the paper beneath the artwork, so every petal keeps its own sharp edge.
+{
+  const glow=document.createElement('i'), frames=document.querySelectorAll('#film,#gift'), HALF=150; glow.className='glow';
+  let host=null,tx=0,ty=0,x=0,y=0,on=0,want=0,last=0,busy=false;
+  const step=now=>{
+    const dt=Math.min(.05,Math.max(0,now-last)/1000); last=now;
+    x=damp(x,tx,9,dt); y=damp(y,ty,9,dt); on=damp(on,want,want?4:5,dt);
+    glow.style.transform=`translate(${x-HALF}px,${y-HALF}px)`; glow.style.opacity=on;
+    if(want||on>.004)requestAnimationFrame(step); else{busy=false; on=0; glow.remove(); host=null;}
+  };
+  addEventListener('pointermove',e=>{
+    if(e.pointerType!=='mouse')return;
+    for(const f of frames){   // the drawn frames turn their bright edge toward the mouse
+      const b=f.getBoundingClientRect(), dx=e.clientX-b.left-b.width/2, dy=e.clientY-b.top-b.height/2, len=Math.hypot(dx,dy)||1, k=Math.min(1,len/60);
+      if(b.bottom>0&&b.top<innerHeight){f.style.setProperty('--lx',(dx/len*k).toFixed(3)); f.style.setProperty('--ly',(dy/len*k).toFixed(3));}
+    }
+    const el=document.body.classList.contains('sealed')?null:e.target.closest?.('#card,.bloom,.vines');
+    if(!el){want=0; return;}
+    if(el.id==='card'){ if(e.target.id!=='invite')return; tx=e.offsetX; ty=e.offsetY; }   // offset is measured on the tilted card itself
+    else{const b=el.getBoundingClientRect(); tx=e.clientX-b.left; ty=e.clientY-b.top;}
+    if(el!==host){host=el; el.append(glow); x=tx; y=ty; on=0;}
+    want=1; if(!busy){busy=true; last=performance.now(); requestAnimationFrame(step);}
+  });
+  document.documentElement.addEventListener('pointerleave',()=>want=0);
+}
+
+// Wedding details: the doors swing open on tap. What is inside stays out of reach until then.
+{
+  const folio=$('#folio'), doors=folio.querySelector('.doors'), inside=folio.querySelector('.inside'), shut=folio.querySelector('.shut');
+  const set=open=>{
+    folio.classList.toggle('open',open); inside.inert=!open; doors.setAttribute('aria-expanded',open);
+    (open?shut:doors).focus({preventScroll:true});
+    if(open)folio.scrollIntoView({block:folio.offsetHeight<innerHeight?'center':'start'});
+  };
+  doors.onclick=()=>set(true); shut.onclick=()=>set(false);
+}
+
+// When the story opens, bring their words into view
+for(const d of document.querySelectorAll('.page details'))d.addEventListener('toggle',()=>{
+  if(!d.open)return;
+  const all=d.offsetHeight<innerHeight, el=d;   // show the whole piece when it fits on one screen
+  el.scrollIntoView({block:all||el.offsetHeight<innerHeight*.8?'center':'start'});
+});
+
+// Magnetic buttons: the one nearest the mouse leans toward it by a few pixels, then eases back. Only one moves at a time.
+{
+  const REACH=36, MOST=7, buttons=document.querySelectorAll('.btn,#pause,#again,.page summary,#folio'), cap=v=>Math.max(-MOST,Math.min(MOST,v*.1));
+  let held=null;
+  const release=()=>{if(held){held.classList.remove('pull'); held.style.translate=''; held=null;}};
+  addEventListener('pointermove',e=>{
+    if(e.pointerType!=='mouse'||document.body.classList.contains('sealed')||matchMedia('(prefers-reduced-motion:reduce)').matches)return release();
+    let best=null, near=REACH, lean;
+    for(const b of buttons){
+      if(b.matches('.wait,.in,:disabled'))continue;
+      const box=b.getBoundingClientRect(); if(!box.width||!b.checkVisibility())continue;   // hidden, such as the closed calendar choices
+      const [ox=0,oy=0]=(getComputedStyle(b).translate.match(/-?[\d.]+/g)||[]).map(Number);   // measure from its resting place, so it can't chase itself
+      const x=e.clientX-box.left-box.width/2+ox, y=e.clientY-box.top-box.height/2+oy;
+      const gap=Math.hypot(Math.max(0,Math.abs(x)-box.width/2),Math.max(0,Math.abs(y)-box.height/2));
+      if(gap<near){near=gap; best=b; lean=`${cap(x)}px ${cap(y)}px`;}
+    }
+    if(best!==held)release();
+    if(best){held=best; best.classList.add('pull'); best.style.translate=lean;}
+  });
+  document.documentElement.addEventListener('pointerleave',release);
+}
+
+// Guests and dietary needs only matter for a yes. Disabled fields are left out of the reply.
+const reply=$('#reply'), send=reply.querySelector('.main'), people=$('#people');
+const DIETS=['Vegetarian','Nut allergy','Other'];
+// Each guest gets a name line and their own dietary choices. Guest 1 is the person replying, whose name is already asked above.
+function addPerson(k){
+  const own=k===1?'Your':`Guest ${k}`, key=k===1?'':`Guest ${k} `;
+  const box=document.createElement('div'); box.className='person';
+  box.innerHTML=(k===1?'':`<label>Guest ${k} full name<input id="guest${k}" name="Guest ${k}" autocomplete="off" required></label>`)+
+    `<fieldset><legend>${own} dietary needs</legend><div class="pick chips">${DIETS.map(d=>`<label><input type="checkbox" name="${key}Dietary needs" value="${d}">${d}</label>`).join('')}</div>
+     <label class="otherbox" hidden>Please tell us<input id="other${k}" name="${key}Other dietary needs" disabled required></label></fieldset>`;
+  people.append(box);
+}
+function countPeople(){
+  const n=Math.min(10,Math.max(1,Math.floor(+$('#guests').value)||1));
+  while(people.children.length>n)people.lastChild.remove();
+  while(people.children.length<n)addPerson(people.children.length+1);
+}
+countPeople();
+reply.addEventListener('input',e=>{
+  if(e.target.name==='Attending'){const m=$('#more'); m.hidden=m.disabled=e.target.value!=='Yes';}
+  if(e.target.id==='guests')countPeople();
+  if(e.target.value==='Other'&&e.target.type==='checkbox'){const o=e.target.closest('fieldset').querySelector('.otherbox'); o.hidden=o.querySelector('input').disabled=!e.target.checked;}
+  // Any change after replying makes the button ready to press again
+  if(send.classList.contains('done')){send.classList.remove('done'); send.querySelector('span').textContent='Send my RSVP'; reply.querySelector('output').replaceChildren();}
+});
+
+// Sends the reply to the couple's Google Sheet. The same id is used if a guest edits and sends again, so their rows are replaced, not doubled.
+const replyId=globalThis.crypto?.randomUUID?.()??Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,12);
+function say(title,line,thanks){
+  const out=reply.querySelector('output'), big=document.createElement('strong');
+  big.textContent=title; if(thanks)big.className='thanks'; out.replaceChildren(big,line); out.focus({preventScroll:true}); out.scrollIntoView({block:'nearest'});
+}
+reply.onsubmit=async e=>{
+  e.preventDefault();
+  const label=send.querySelector('span'), url=reply.dataset.endpoint, f=new FormData(reply), name=f.get('Name').trim(), yes=f.get('Attending')==='Yes';
+  if(send.disabled)return;
+  if(!url){say('Replies open soon','Please check back shortly to send your RSVP.'); return;}
+  const guests=!yes?[]:[...people.children].map((box,i)=>({
+    name:i?box.querySelector('input').value:name,
+    dietary:[...box.querySelectorAll(':checked')].map(c=>c.value),
+    other:box.querySelector('.otherbox input').value
+  }));
+  send.disabled=true; send.classList.remove('done'); label.textContent='Sending your RSVP';
+  try{
+    // Plain text keeps this a simple request, which Apps Script accepts from any site
+    const res=await fetch(url,{method:'POST',body:JSON.stringify({id:replyId,invite:reply.dataset.invite,name,attending:f.get('Attending'),message:f.get('Message'),website:f.get('website'),guests}),signal:AbortSignal.timeout(30000)});
+    if(!(await res.json()).ok)throw new Error('The Sheet did not accept the reply');
+    send.classList.add('done'); label.textContent='RSVP sent';
+    say(`Thank you, ${name.split(/\s+/)[0]}`,yes?'We look forward to celebrating with you. To change anything, edit your answers and send again.':'Thank you for letting us know. If your plans change, edit your answers and send again.',true);
+  }catch(err){
+    console.error('RSVP not sent',err);
+    label.textContent='Try again';
+    say('Not sent yet','Your RSVP did not reach us. Your answers are still here, so please check your connection and try again.');
+  }finally{send.disabled=false;}
+};
+}
+</script>
+<script type="module">
+const $=s=>document.querySelector(s), stage=$('#stage'), rest=[$('main'),$('footer')];
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let play=null, start=()=>{};   // filled in once the 3D scene is ready
+
+function seal(){
+  stage.hidden=false; stage.classList.remove('done','opening','light');
+  document.body.classList.add('sealed'); rest.forEach(e=>e.inert=true);
+  scrollTo({top:0,behavior:'instant'}); $('#open').focus({preventScroll:true}); start();
+}
+function reveal(){
+  document.body.classList.remove('sealed'); rest.forEach(e=>e.inert=false); stage.classList.add('done');
+  setTimeout(()=>stage.hidden=stage.classList.contains('done'),still?0:650);
+}
+$('#open').onclick=()=>{ if(stage.classList.contains('opening'))return; stage.classList.add('opening'); play&&!still?play():reveal(); };
+$('#again').onclick=seal;
+seal();
+
+try{
+const THREE=await import('three');
+const {RoomEnvironment}=await import('three/addons/environments/RoomEnvironment.js');
+await Promise.race([document.fonts.load('200px "Pinyon Script"','NA&'),new Promise(r=>setTimeout(r,2500))]);
+
+const renderer=new THREE.WebGLRenderer({antialias:true,alpha:true});
+renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+renderer.shadowMap.enabled=true; renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+stage.prepend(renderer.domElement);
+const scene=new THREE.Scene(), camera=new THREE.PerspectiveCamera(30,1,.1,60);
+scene.environment=new THREE.PMREMGenerator(renderer).fromScene(new RoomEnvironment(),.04).texture;
+scene.environmentIntensity=.34;
+
+const load=async(k,srgb)=>{const t=await new THREE.TextureLoader().loadAsync(RELIEF[k]); if(srgb)t.colorSpace=THREE.SRGBColorSpace; t.anisotropy=8; return t;};
+const [art,normal,face]=await Promise.all([load('art',1),load('normal'),load('card',1)]);
+
+const paper=new THREE.MeshStandardMaterial({map:art,normalMap:normal,normalScale:new THREE.Vector2(1.25,1.25),roughness:.62,side:THREE.DoubleSide});
+const plain=new THREE.MeshStandardMaterial({color:0xe9dfd6,roughness:.5});
+const lining=new THREE.MeshStandardMaterial({color:0xa87f4c,normalMap:normal,normalScale:new THREE.Vector2(1,1),roughness:.45,metalness:.25,side:THREE.DoubleSide});
+const gold=new THREE.MeshStandardMaterial({color:0xb98a48,roughness:.3,metalness:.9});
+const mesh=(g,m,parent,z=0)=>{const o=new THREE.Mesh(g,m); o.position.z=z; o.castShadow=o.receiveShadow=true; parent.add(o); return o;};
+// The envelope is 2 units wide, which spans the 941px artwork. v() maps a height in units to the texture.
+const UNIT=941/2/1672, uv=(g,v)=>{const p=g.attributes.position,a=[]; for(let i=0;i<p.count;i++)a.push((p.getX(i)+1)/2,v(p.getY(i))); g.setAttribute('uv',new THREE.Float32BufferAttribute(a,2)); return g;};
+
+const root=new THREE.Group(), env=new THREE.Group(); scene.add(root); root.add(env);
+mesh(uv(new THREE.PlaneGeometry(2,3),y=>(y+1.5)*UNIT),lining,env);
+mesh(uv(new THREE.PlaneGeometry(2,3),y=>(y+1.5)*UNIT),paper,env,-.012);
+
+// Front pocket: dipped top edge, gently pillowed
+const pg=new THREE.PlaneGeometry(2,3,48,72), pp=pg.attributes.position;
+for(let i=0;i<pp.count;i++){
+  const x=pp.getX(i), t=(pp.getY(i)+1.5)/3, y=-1.5+t*(3-.5*(1-x*x));
+  pp.setXYZ(i,x,y,.08*(1-x**4)*(1-(y/1.5)**4));
+}
+uv(pg,y=>(y+1.5)*UNIT).computeVertexNormals(); mesh(pg,paper,env,.05);
+
+// Flap: the invitation's ogee arch, upside down
+const hinge=new THREE.Group(); hinge.position.set(0,1.5,.09); env.add(hinge);
+const half=[[1,.46,.94,.55,.8,.62],[.8,.82,.68,.95,.5,1.02],[.48,1.2,.35,1.32,.17,1.38],[.07,1.42,.02,1.58,0,1.78]];
+const flap=new THREE.Shape(); flap.moveTo(1,0); flap.lineTo(1,-.3);
+half.forEach(c=>flap.bezierCurveTo(c[0],-c[1],c[2],-c[3],c[4],-c[5]));
+const ends=[[1,.3],...half.map(c=>[c[4],c[5]])];
+for(let i=3;i>=0;i--){const c=half[i]; flap.bezierCurveTo(-c[2],-c[3],-c[0],-c[1],-ends[i][0],-ends[i][1]);}
+flap.lineTo(-1,0);
+const fv=y=>1+y*UNIT;
+mesh(uv(new THREE.ExtrudeGeometry(flap,{depth:.012,bevelThickness:.01,bevelSize:.008,bevelSegments:3,curveSegments:20}),fv),paper,hinge);
+mesh(uv(new THREE.ShapeGeometry(flap,20),fv),lining,hinge,-.0125);
+
+// Raised moulding and a row of real pearls follow the flap edge
+const turn=-1, edge=flap.getSpacedPoints(260).filter(p=>p.y<-.03), inset=d=>edge.map((p,i)=>{
+  const a=edge[Math.max(0,i-1)], b=edge[Math.min(edge.length-1,i+1)], t=new THREE.Vector2().subVectors(b,a).normalize();
+  return new THREE.Vector3(p.x-t.y*d*turn,p.y+t.x*d*turn,0);
+}).filter(p=>edge.every(e=>Math.hypot(e.x-p.x,e.y-p.y)>d*.96)); // drops points that would cross over in tight corners
+mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(inset(.035)),400,.015,8),plain,hinge,.024);
+const row=new THREE.CatmullRomCurve3(inset(.085)).getSpacedPoints(118);
+const pearls=new THREE.InstancedMesh(new THREE.SphereGeometry(.0175,16,12),new THREE.MeshPhysicalMaterial({color:0xf6ece2,roughness:.22,clearcoat:1,clearcoatRoughness:.15}),row.length);
+row.forEach((p,i)=>pearls.setMatrixAt(i,new THREE.Matrix4().makeTranslation(p.x,p.y,.03)));
+pearls.castShadow=true; hinge.add(pearls);
+
+// Wax seal with the couple's initials pressed in
+const wax=new THREE.Group(); env.add(wax);
+const lathe=new THREE.LatheGeometry([[0,-.03],[.27,-.03],[.305,.0],[.3,.04],[.27,.062],[.24,.058],[.222,.034],[0,.034]].map(p=>new THREE.Vector2(...p)),96), lp=lathe.attributes.position;
+for(let i=0;i<lp.count;i++){const x=lp.getX(i),z=lp.getZ(i),r=Math.hypot(x,z),a=Math.atan2(z,x); if(r>.25){const k=1+.045*Math.sin(3*a+1)+.03*Math.sin(5*a)+.015*Math.sin(9*a+2); lp.setX(i,x*k); lp.setZ(i,z*k);}}
+lathe.rotateX(Math.PI/2); lathe.computeVertexNormals(); mesh(lathe,gold,wax);
+const cv=document.createElement('canvas'); cv.width=cv.height=512; const c=cv.getContext('2d');
+c.fillStyle='#000'; c.fillRect(0,0,512,512); c.filter='blur(1.5px)'; c.fillStyle=c.strokeStyle='#fff'; c.lineWidth=7;
+c.beginPath(); c.arc(256,256,226,0,7); c.stroke();
+for(let i=0;i<44;i++){const a=i/44*Math.PI*2; c.beginPath(); c.arc(256+204*Math.cos(a),256+204*Math.sin(a),6,0,7); c.fill();}
+c.textAlign='center'; c.lineWidth=4;
+for(const [t,s,x,y] of [['N',190,150,290],['&',80,256,394],['A',190,358,290]]){c.font=t==='&'?`italic ${s}px Georgia,serif`:`${s}px "Pinyon Script",cursive`; c.fillText(t,x,y); c.strokeText(t,x,y);}
+const bump=new THREE.CanvasTexture(cv); bump.anisotropy=8;
+// Tint the raised parts lighter so the initials read from any angle
+const tint=document.createElement('canvas'); tint.width=tint.height=512; const g2=tint.getContext('2d');
+g2.fillStyle='#8f652f'; g2.fillRect(0,0,512,512); g2.globalCompositeOperation='lighten'; g2.drawImage(cv,0,0); g2.globalCompositeOperation='multiply'; g2.fillStyle='#ffdf9f'; g2.fillRect(0,0,512,512);
+const stampMap=new THREE.CanvasTexture(tint); stampMap.colorSpace=THREE.SRGBColorSpace; stampMap.anisotropy=8;
+const stamp=new THREE.MeshStandardMaterial({map:stampMap,bumpMap:bump,bumpScale:5,roughness:.42,metalness:.55});
+mesh(new THREE.CircleGeometry(.224,64),stamp,wax,.036);
+
+const card=new THREE.Group(); root.add(card);
+mesh(new THREE.BoxGeometry(1.62,1.62*1672/941,.012),[plain,plain,plain,plain,new THREE.MeshStandardMaterial({map:face,roughness:.8}),plain],card);
+
+// Copy of #card's CSS box-shadow, so nothing changes when the page takes over from the 3D scene
+const soft=new THREE.Mesh(new THREE.PlaneGeometry(1,1),new THREE.MeshBasicMaterial({transparent:true,opacity:0,depthWrite:false})), PAD=70; soft.position.z=-.012; card.add(soft);
+const flat=new THREE.Mesh(new THREE.PlaneGeometry(1.62,1.62*1672/941),new THREE.MeshBasicMaterial({map:face,transparent:true,opacity:0,depthWrite:false})); flat.position.z=.0065; card.add(flat);
+function softShadow(){
+  const {offsetWidth:w,offsetHeight:h}=$('#card'), k=document.createElement('canvas'); k.width=w+2*PAD; k.height=h+2*PAD;
+  const g=k.getContext('2d'), far=5000;
+  for(const [y,b,col] of [[14,34,'#8a786799'],[2,5,'#8a786755']]){g.shadowColor=col; g.shadowBlur=b; g.shadowOffsetX=far; g.shadowOffsetY=y; g.fillStyle='#000'; g.fillRect(PAD-far,PAD,w,h);}
+  soft.material.map?.dispose(); soft.material.map=new THREE.CanvasTexture(k); soft.material.map.colorSpace=THREE.SRGBColorSpace; soft.material.needsUpdate=true;
+  soft.scale.set(1.62*k.width/w,1.62*k.height/w,1);
+}
+const back=new THREE.Mesh(new THREE.PlaneGeometry(40,40),new THREE.ShadowMaterial({opacity:.38})); back.position.z=-.35; back.receiveShadow=true; scene.add(back);
+
+// Loose embossed petals drifting past
+const pet=new THREE.PlaneGeometry(.15,.22,10,16), q=pet.attributes.position;
+for(let i=0;i<q.count;i++){const t=q.getY(i)/.22+.5, x=q.getX(i)*Math.sin(Math.PI*t**1.7)**.6; q.setXYZ(i,x,q.getY(i),2.5*x*x+.09*t*t);}
+pet.computeVertexNormals();
+const petals=new THREE.InstancedMesh(pet,new THREE.MeshStandardMaterial({roughness:.6,side:THREE.DoubleSide}),26), dummy=new THREE.Object3D();
+scene.add(petals);
+const accents=['pink','pink-light','pink-deep'].map(n=>new THREE.Color(getComputedStyle(document.documentElement).getPropertyValue('--'+n).trim()));
+for(let i=0;i<26;i++)petals.setColorAt(i,accents[i%accents.length]);
+const rnd=[...Array(26)].map((_,i)=>[1,2,3,4].map(k=>{const s=Math.sin(i*127.1+k*311.7)*43758.5453; return s-Math.floor(s);}));
+
+scene.add(new THREE.HemisphereLight(0xfff6ea,0x8d7358,.4));
+const key=new THREE.DirectionalLight(0xfff0dc,1.85); key.castShadow=true; key.shadow.mapSize.set(2048,2048); key.shadow.radius=5; key.shadow.bias=-.0006; key.shadow.normalBias=.01;
+Object.assign(key.shadow.camera,{left:-3,right:3,top:4,bottom:-4,near:.5,far:14}); scene.add(key);
+
+let dist=8;
+function size(){
+  const w=innerWidth,h=innerHeight; camera.aspect=w/h;
+  const tan=Math.tan(Math.PI/12); dist=Math.max(3*1.27/(2*tan),2.2/(2*tan*w/h));
+  camera.position.z=dist; camera.updateProjectionMatrix(); renderer.setSize(w,h,false);
+}
+size(); addEventListener('resize',size);
+const ptr={x:0,y:0,seen:false};
+addEventListener('pointermove',e=>{ptr.x=e.clientX/innerWidth*2-1; ptr.y=1-e.clientY/innerHeight*2; ptr.seen=e.pointerType==='mouse';});
+
+// Apple's spring, position over time. len is the felt duration in seconds, bounce 0 never overshoots.
+function spring(t,start,len,bounce=0){
+  t-=start; if(t<=0)return 0;
+  const w=2*Math.PI/len, z=1-bounce;
+  if(z>=1)return 1-(1+w*t)*Math.exp(-w*t);
+  const d=w*Math.sqrt(1-z*z); return 1-Math.exp(-z*w*t)*(Math.cos(d*t)+z*w/d*Math.sin(d*t));
+}
+const mix=(a,b,t)=>a+(b-a)*t;
+let began=0, tx=0, ty=0, before=0, held=false, press=0;
+const END=3.7;
+$('#open').addEventListener('pointerdown',()=>held=true); addEventListener('pointerup',()=>held=false); addEventListener('pointercancel',()=>held=false);
+// Nobody has to wait: a second tap goes straight to the invitation
+stage.addEventListener('pointerdown',()=>{if(began&&performance.now()-began>900&&!stage.classList.contains('done'))reveal();});
+function frame(ms){
+  const now=ms/1000, t=began?(ms-began)/1000:0, calm=1-spring(t,0,1.1), dt=Math.min(.05,(ms-before)/1000), follow=1-Math.exp(-3.7*dt); before=ms;
+  press+=((held&&!began?1:0)-press)*(1-Math.exp(-22*dt));
+  const wx=ptr.seen?ptr.x:Math.sin(now*.6)*.8, wy=ptr.seen?ptr.y:Math.cos(now*.45)*.5;
+  tx+=(wx-tx)*follow; ty+=(wy-ty)*follow;
+  root.rotation.set(-ty*.13*calm,tx*.26*calm,0); root.position.y=.1*calm+Math.sin(now*.9)*.025*calm;
+  key.position.set(-1.6+tx*3.4*calm,2.6+ty*1.8*calm,3.4);
+
+  const pop=spring(t,0,.45,.3), fall=Math.max(0,t-.3);
+  wax.position.set(fall*.5,-.13-fall*fall*5,.262+pop*.5-press*.035); wax.scale.setScalar(1-press*.05); wax.rotation.set(-fall*4,fall*2.4,mix(-.12,.3,pop)); wax.visible=fall<1.4;
+  hinge.position.z=mix(.09,-.02,spring(t,.75,.5));   // the open flap folds behind the rising card
+  hinge.rotation.x=mix(-.078,-Math.PI*1.03,spring(t,.3,1.05,.12));
+  const down=spring(t,.35,1.1), gone=spring(t,2.1,1.35);
+  env.position.set(0,-1.25*down-6*gone,0); env.rotation.x=-.5*gone;
+
+  // The card ends exactly where the real invitation sits on the page, so the hand-over is invisible.
+  const r=$('#invite').getBoundingClientRect(), z=.7, px=2*(dist-z)*Math.tan(Math.PI/12)/innerHeight, last=spring(t,2.05,1.1), up=spring(t,1.15,1.05);
+  card.position.set(mix(0,(r.left+r.width/2-innerWidth/2)*px,last),mix(-1.25*down+2.15*up-.04,(innerHeight/2-r.top-r.height/2)*px,last),mix(.03,z-.006,last));
+  back.material.opacity=.38*(1-spring(t,1.9,1.2)); soft.material.opacity=flat.material.opacity=spring(t,2.2,1);
+  card.scale.setScalar(mix(1,r.width*px/1.62,last));
+
+  rnd.forEach((s,i)=>{
+    dummy.position.set((s[0]-.5)*7+Math.sin(now*.5+s[3]*9)*.35,3.4-((now*(.12+s[1]*.16)+s[2]*7)%7),s[3]<.7?-.2-s[1]*.1+.25*s[3]:.9+s[3]*.8);
+    dummy.rotation.set(now*.4+s[0]*9,now*.3+s[1]*9,s[2]*9+now*.2); dummy.scale.setScalar(.55+s[1]*.6); dummy.updateMatrix(); petals.setMatrixAt(i,dummy.matrix);
+  });
+  petals.instanceMatrix.needsUpdate=true;
+  renderer.render(scene,camera);
+  if(t>2.05)stage.classList.add('light');   // bronze melts into the ivory page
+  if(t>END&&!stage.classList.contains('done')){reveal(); setTimeout(()=>{if(stage.hidden)renderer.setAnimationLoop(null);},700);}
+}
+start=()=>{began=0; before=performance.now(); renderer.setAnimationLoop(frame);};
+play=()=>{softShadow(); began=performance.now();};
+await renderer.compileAsync(scene,camera);
+if(!stage.classList.contains('opening'))start();
+}catch(err){
+  console.error('3D envelope unavailable, showing the invitation directly.',err);
+  if(!stage.classList.contains('done'))reveal();
+}
+</script>
+</body>
+</html>
