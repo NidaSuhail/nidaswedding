@@ -109,12 +109,14 @@ a{color:inherit}
 /* Pearls are drawn, because iPhones turn a dotted border into squares */
 #count div::after{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 74 100%22%3E%3Cpath d=%22M5.5 37A31.5 31.5 0 0 1 68.5 37V91A3.5 3.5 0 0 1 65 94.5H9A3.5 3.5 0 0 1 5.5 91Z%22 fill=%22none%22 stroke=%22%23b3a293%22 stroke-width=%222.3%22 stroke-linecap=%22round%22 stroke-dasharray=%220 4.2805%22 transform=%22translate%28.35 .45%29%22/%3E%3Cpath d=%22M5.5 37A31.5 31.5 0 0 1 68.5 37V91A3.5 3.5 0 0 1 65 94.5H9A3.5 3.5 0 0 1 5.5 91Z%22 fill=%22none%22 stroke=%22%23fffaf4%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-dasharray=%220 4.2805%22/%3E%3C/svg%3E") 0 0/100% 100%}
 #count dd{font:400 clamp(27px,5.8vw,56px)/1.15 var(--serif);font-variant-numeric:tabular-nums lining-nums!important}
-#count dt{font-size:clamp(13px,1.8vw,17px)}
+#count dt{font-size:clamp(14px,3.9vw,18px)}
+@media(max-width:380px){#count{flex-wrap:nowrap;gap:6px}#count>div{flex:1;min-width:0;padding-inline:0}#count dt{font-size:13.5px}}
 .date{font-size:clamp(21px,3vw,28px)}
 .date strong{display:flex;align-items:center;justify-content:center;gap:clamp(16px,3vw,30px);margin-top:10px;font:400 clamp(40px,7.6vw,68px)/1.2 var(--serif);white-space:nowrap}
 .date strong::before,.date strong::after{content:"";width:clamp(34px,9vw,110px);height:2px;border-radius:2px;background:var(--pink-deep)}
 
-#cal{margin-top:34px}
+#go{margin-top:30px;min-width:150px;letter-spacing:.14em;text-indent:.14em;border-color:#0000;background:var(--pink)}
+#cal{margin-top:16px}
 #cal summary{list-style:none}
 #cal summary::-webkit-details-marker{display:none}
 #cal[open] summary{background:var(--pink-light)}
@@ -132,22 +134,19 @@ a{color:inherit}
 #pause svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round}
 #pause .g{display:none;fill:currentColor;stroke-linejoin:round}
 #pause.off .p{display:none}#pause.off .g{display:block}
-#gift{position:relative;width:min(520px,100%);margin:44px auto 14px;aspect-ratio:560/280}
-#gift svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
-#gift p{position:absolute;inset:27% 0 auto;font:400 clamp(34px,7.6vw,64px)/1.1 var(--script)}
 
 /* Our Story: a lace heart that opens when tapped */
 .page summary{position:relative;display:block;margin:0 auto;list-style:none;cursor:pointer;transition:translate .56s var(--smooth),scale .7s var(--pop)}
 .page summary::-webkit-details-marker{display:none}
 .page summary:active{scale:.97;transition-duration:.1s}
 .page summary:focus-visible{outline:2px solid var(--ink);outline-offset:6px}
-.page .tap{display:block;font-size:15px;letter-spacing:.05em;line-height:1.4}
+.page .tap{display:block;font-size:16.5px;letter-spacing:.05em;line-height:1.4}
 #story .tap::before{content:"Tap to open"}
 #story [open] .tap::before{content:"Tap to close"}
 #story summary{--s:min(490px,100vw - 12px);width:var(--s);margin:0 0 0 calc(50% - var(--s)/2);aspect-ratio:880/820;background:url(assets/heart.png) 0 0/100% 100%}
 #story summary>*{position:absolute;inset-inline:0;text-align:center}
 #story summary h2{top:27%;font-size:min(42px,9.2vw)}
-#story .tap{top:57%;font-size:min(15px,4vw)}
+#story .tap{top:57%;font-size:min(16.5px,4.3vw)}
 #story .tale{max-width:28em;margin:30px auto 0;font:400 18px/1.85 var(--serif);text-wrap:balance}
 #map{width:min(540px,100vw - 28px);margin:64px 0 0 calc(50% - min(540px,100vw - 28px)/2)}
 #map svg{display:block;width:100%;height:auto;overflow:visible}
@@ -165,9 +164,9 @@ a{color:inherit}
 #folio dl{flex:1;display:grid;grid-template-columns:1fr 1fr;align-content:space-evenly;gap:4.4cqw 0;width:100%;margin-top:2cqw}
 #folio dl>div{padding:0 1cqw}
 #folio dl>div:nth-child(even){border-left:1px solid var(--pink-deep)}
-#folio dt{font:500 max(12.5px,3.5cqw)/1.4 var(--serif);letter-spacing:.2em;text-indent:.2em;text-transform:uppercase}
-#folio dd{margin-top:3px;font-size:max(15.5px,4.5cqw);line-height:1.5}
-#folio .shut{position:relative;padding:3px 14px;border:0;background:none;color:inherit;font:400 15px var(--serif);letter-spacing:.05em;cursor:pointer;text-decoration:underline;text-decoration-color:var(--pink-deep);text-underline-offset:5px}
+#folio dt{font:500 max(14px,4cqw)/1.4 var(--serif);letter-spacing:.2em;text-indent:.2em;text-transform:uppercase}
+#folio dd{margin-top:3px;font-size:max(15.5px,4.9cqw);line-height:1.5}
+#folio .shut{position:relative;padding:3px 14px;border:0;background:none;color:inherit;font:400 16.5px var(--serif);letter-spacing:.05em;cursor:pointer;text-decoration:underline;text-decoration-color:var(--pink-deep);text-underline-offset:5px}
 #folio .shut::after{content:"";position:absolute;inset:-9px -20px}
 #folio .doors{position:absolute;inset:0;padding:0;border:0;background:none;color:inherit;font:inherit;cursor:pointer;transform-style:preserve-3d;transition:visibility 0s}
 #folio .door{position:absolute;top:0;bottom:0;left:0;width:50%;overflow:hidden;transform-origin:0 50%;box-shadow:0 14px 34px #8a786777,0 2px 5px #8a786755;transition:transform 1.25s var(--smooth),opacity .35s linear}
@@ -211,6 +210,7 @@ a{color:inherit}
 #rsvp{text-indent:0;display:flex;align-items:center;justify-content:center;gap:clamp(16px,3vw,30px);letter-spacing:.16em}
 #rsvp span{margin:0 -.16em 0 0;font:inherit;letter-spacing:inherit}
 #rsvp::before,#rsvp::after{content:"";width:clamp(34px,9vw,110px);height:2px;background:var(--pink-deep)}
+#reply-band .named{max-width:22em;margin:8px auto 0;font-size:17px;line-height:1.5;text-wrap:balance}
 #reply-band .by{margin-top:14px;font-size:clamp(19px,2.6vw,23px)}
 form{max-width:500px;margin:44px auto 0;display:grid;gap:34px;text-align:left}
 #more,#people,.person{display:grid;gap:34px}
@@ -257,8 +257,6 @@ footer button{font:inherit;color:inherit;background:none;border:0;border-bottom:
  .chips label{padding:0 6px 0 9px;gap:7px;font-size:16px;white-space:nowrap}
  .chips input{width:16px;height:16px}
  .chips label:last-child{grid-column:1/-1}
- #gift{width:calc(100% + 40px);margin-inline:-20px}
- #gift p{font-size:7.4vw}
  #story .tale{margin-top:-4px;font-size:16.5px;line-height:1.85}
 }
 @media(prefers-reduced-motion:no-preference){
@@ -324,6 +322,7 @@ footer button{font:inherit;color:inherit;background:none;border:0;border-bottom:
   <div><dt>days</dt><dd></dd></div><div><dt>hours</dt><dd></dd></div><div><dt>minutes</dt><dd></dd></div><div><dt>seconds</dt><dd></dd></div>
  </dl>
  <p class="date">Saturday July 24th 2027 <strong>at 2 pm</strong></p>
+ <a id="go" class="btn" href="#reply-band">RSVP</a>
  <details id="cal">
   <summary class="btn">Add to calendar</summary>
   <div>
@@ -427,6 +426,7 @@ footer button{font:inherit;color:inherit;background:none;border:0;border-bottom:
 <section id="reply-band" class="band">
  <h2 id="rsvp"><span>RSVP</span></h2>
  <p class="by">Please reply by April 30th 2027</p>
+ <p class="by named">Please reply only for those named on your invitation</p>
   <form id="reply" data-invite="Wedding" data-endpoint="https://script.google.com/macros/s/AKfycbx8JRZXZgKCtRUAUieaXFrJvNUUR7k8jOFmnMl1iNwTwnbgeVbA7VowaVjf89sTjEyFVA/exec">
   <label>Your full name<input id="name" name="Name" autocomplete="name" required></label>
   <fieldset><legend>Can you attend?</legend><div class="pick">
@@ -455,26 +455,6 @@ footer button{font:inherit;color:inherit;background:none;border:0;border-bottom:
  <i class="petal" style="--c:var(--pink);left:91%;--d:-7s;scale:0.8"></i>
  <h2>Nida &amp; Aamaan</h2>
  <p>We look forward to celebrating with you</p>
- <div id="gift">
-  <svg viewBox="0 66 560 280" aria-hidden="true">
-   <defs><path id="frame" d="M280 78C262 100 236 104 206 104H112C110 128 92 142 66 144C68 168 58 182 40 190C58 198 68 212 66 236C92 238 110 252 112 276H206C236 276 262 280 280 300C298 280 324 276 354 276H448C450 252 468 238 494 236C492 212 502 198 520 190C502 182 492 168 494 144C468 142 450 128 448 104H354C324 104 298 100 280 78Z"/>
-    <clipPath id="sprigcut"><rect x="8" y="4" width="136" height="196"/></clipPath><clipPath id="flowercut"><circle cx="85" cy="238" r="37"/></clipPath>
-    <radialGradient id="sf" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(280 292) scale(142 48)"><stop offset=".72" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
-    <mask id="sprigfade" maskUnits="userSpaceOnUse" x="100" y="200" width="360" height="180"><rect x="100" y="200" width="360" height="180" fill="url(#sf)"/></mask></defs>
-   <g fill="none" stroke-linejoin="round">
-    <use class="lo" href="#frame" stroke="#a08c7a" stroke-opacity=".45" stroke-width="9"/>
-    <use class="hi" href="#frame" stroke="#fffaf4" stroke-width="9"/>
-    <use href="#frame" stroke="#ece3da" stroke-width="8"/>
-    <g transform="translate(280 190) scale(.945 .895) translate(-280 -190)" stroke-linecap="round"><use href="#frame" stroke="#a89686" stroke-width="5.4" stroke-dasharray="0 9.5" class="lo"/><use href="#frame" stroke="#fffaf4" stroke-width="4.8" stroke-dasharray="0 9.5"/></g>
-   </g>
-   <g mask="url(#sprigfade)">
-    <image id="sprig" href="assets/vine-left.jpg" width="150" height="440" clip-path="url(#sprigcut)" transform="translate(292 338) rotate(-82) scale(.62)"/>
-    <image href="assets/vine-left.jpg" width="150" height="440" clip-path="url(#sprigcut)" transform="translate(268 338) scale(-1 1) rotate(-82) scale(.62)"/>
-   </g>
-   <image href="assets/vine-left.jpg" width="150" height="440" clip-path="url(#flowercut)" transform="translate(203.5 83) scale(.9)" mask="none"/>
-  </svg>
-  <p>No Boxed Gifts</p>
- </div>
  <button id="again" type="button">Seal the envelope again</button>
 </footer>
 
@@ -519,7 +499,7 @@ if(!matchMedia('(prefers-reduced-motion:reduce)').matches){
   };
   new IntersectionObserver(([e])=>{seen=e.isIntersecting; if(seen&&!busy){busy=true; last=performance.now(); requestAnimationFrame(step);}}).observe($('#top'));
 
-  const items=document.querySelectorAll('#date h2,#count>div,.date,#cal,#venue h2,#venue address,#film,#gift,.page summary,#map,#folio,#reply-band h2,#program h2,#flow,#program li,.by,#reply>*:not(#more,output),footer h2,footer p,footer button');
+  const items=document.querySelectorAll('#date h2,#count>div,.date,#go,#cal,#venue h2,#venue address,#film,.page summary,#map,#folio,#reply-band h2,#program h2,#flow,#program li,.by,#reply>*:not(#more,output),footer h2,footer p,footer button');
   const show=new IntersectionObserver(es=>es.filter(e=>e.isIntersecting).forEach((e,i)=>{
     const el=e.target; show.unobserve(el); el.style.setProperty('--late',Math.min(i,5)*.15+'s'); el.classList.add('in'); el.classList.remove('wait');
     setTimeout(()=>{el.classList.remove('in'); el.style.removeProperty('--late');},2100);   // hands the element back to its own transitions
@@ -529,7 +509,7 @@ if(!matchMedia('(prefers-reduced-motion:reduce)').matches){
 
 // Warm light under the embossing: a glow that brightens the paper beneath the artwork, so every petal keeps its own sharp edge.
 {
-  const glow=document.createElement('i'), frames=document.querySelectorAll('#film,#gift'), HALF=150; glow.className='glow';
+  const glow=document.createElement('i'), frames=document.querySelectorAll('#film'), HALF=150; glow.className='glow';
   let host=null,tx=0,ty=0,x=0,y=0,on=0,want=0,last=0,busy=false;
   const step=now=>{
     const dt=Math.min(.05,Math.max(0,now-last)/1000); last=now;
